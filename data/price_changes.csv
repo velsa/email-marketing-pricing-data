@@ -1,0 +1,23 @@
+month,platform_id,contacts,plan_before,plan_after,usd_before,usd_after,change_pct,billed,last_month_at_old_price
+2023-07,mailerlite,1000,Growing Business,Growing Business,10.0,15.0,50.0,monthly,2023-06
+2023-07,mailerlite,10000,Growing Business,Growing Business,54.0,73.0,35.2,monthly,2023-06
+2023-11,mailchimp,10000,Essentials,Essentials,100.0,110.0,10.0,monthly,2023-10
+2024-01,omnisend,10000,Standard,Standard,115.0,132.0,14.8,monthly,2023-07
+2024-04,emailoctopus,1000,Pro,Pro,10.0,12.0,20.0,monthly,2024-03
+2024-04,emailoctopus,10000,Pro,Pro,36.0,40.0,11.1,monthly,2024-03
+2024-09,sendpulse,1000,Standard,Standard,12.0,15.0,25.0,monthly,2024-08
+2024-09,sendpulse,10000,Standard,Standard,53.0,65.0,22.6,monthly,2024-08
+2025-06,systeme,1000,Startup,Startup,27.0,17.0,-37.0,monthly,2025-05
+2025-08,ghost,1000,Starter,Starter,19.0,18.0,-5.3,monthly,2025-07
+2025-08,ghost,10000,Creator,Publisher,124.0,105.0,-15.3,monthly,2025-07
+2025-09,kit,1000,Creator,Creator,24.17,32.5,34.5,yearly,2025-05
+2025-11,emailoctopus,1000,Pro,Pro,12.0,13.5,12.5,monthly,2025-10
+2025-11,emailoctopus,10000,Pro,Pro,40.0,44.5,11.2,monthly,2025-10
+2026-01,flodesk,1000,Email,Lite,35.0,19.0,-45.7,yearly,2025-05
+2026-01,flodesk,10000,Email,Lite,35.0,66.0,88.6,yearly,2025-05
+2026-04,benchmark,1000,Pro,Pro,37.0,19.0,-48.6,monthly,2026-02
+2026-07,mailerlite,1000,Growing Business,Comfort,15.0,19.0,26.7,monthly,2026-06
+2026-07,mailerlite,10000,Growing Business,Comfort,73.0,89.0,21.9,monthly,2026-06
+2026-10,sender,1000,Standard,Standard,10.0,15.0,50.0,monthly,2026-09
+2026-10,sender,10000,Standard,Standard,57.0,69.0,21.1,monthly,2026-09
+2026-11,beehiiv,1000,Scale,Lite,43.08,49.0,13.7,yearly,2026-10

@@ -1,0 +1,940 @@
+month,platform_id,contacts,cheapest_plan,usd_per_month,billed,archive_url
+2024-08,aweber,1000,Lite,25.0,monthly,https://web.archive.org/web/20240802034508/https://www.aweber.com/pricing.htm
+2024-09,aweber,1000,Lite,25.0,monthly,https://web.archive.org/web/20240906220337/https://www.aweber.com/pricing.htm
+2024-10,aweber,1000,Lite,25.0,monthly,https://web.archive.org/web/20241001095802/https://www.aweber.com/pricing.htm
+2024-11,aweber,1000,Lite,25.0,monthly,https://web.archive.org/web/20241107034840/https://www.aweber.com/pricing.htm
+2024-12,aweber,1000,Lite,25.0,monthly,https://web.archive.org/web/20241211125838/https://www.aweber.com/pricing.htm
+2025-01,aweber,1000,Lite,25.0,monthly,https://web.archive.org/web/20250109202218/https://www.aweber.com:443/pricing.htm
+2025-02,aweber,1000,Lite,25.0,monthly,https://web.archive.org/web/20250201022427/https://www.aweber.com/pricing.htm
+2025-03,aweber,1000,Lite,25.0,monthly,https://web.archive.org/web/20250318124705/https://www.aweber.com/pricing.htm
+2025-04,aweber,1000,Lite,25.0,monthly,https://web.archive.org/web/20250413204622/https://www.aweber.com/pricing.htm
+2025-05,aweber,1000,Lite,25.0,monthly,https://web.archive.org/web/20250503011122/https://www.aweber.com/pricing.htm
+2025-06,aweber,1000,Lite,25.0,monthly,https://web.archive.org/web/20250606222729/https://www.aweber.com/pricing.htm
+2025-07,aweber,1000,Lite,25.0,monthly,https://web.archive.org/web/20250715152608/https://www.aweber.com/pricing.htm
+2025-08,aweber,1000,Lite,25.0,monthly,https://web.archive.org/web/20250802233418/https://www.aweber.com/pricing.htm
+2025-09,aweber,1000,Lite,25.0,monthly,https://web.archive.org/web/20250906102955/https://www.aweber.com/pricing.htm
+2025-10,aweber,1000,Lite,25.0,monthly,https://web.archive.org/web/20251001014620/https://www.aweber.com/pricing.htm
+2025-11,aweber,1000,Lite,25.0,monthly,https://web.archive.org/web/20251102040810/https://www.aweber.com/pricing.htm
+2025-12,aweber,1000,Lite,25.0,monthly,https://web.archive.org/web/20251201013950/https://www.aweber.com/pricing.htm
+2026-01,aweber,1000,Lite,25.0,monthly,https://web.archive.org/web/20260101044921/https://www.aweber.com/pricing.htm
+2026-02,aweber,1000,Lite,25.0,monthly,https://web.archive.org/web/20260201005030/https://www.aweber.com/pricing.htm
+2026-03,aweber,1000,Lite,25.0,monthly,https://web.archive.org/web/20260301012958/https://www.aweber.com/pricing.htm
+2026-04,aweber,1000,Lite,25.0,monthly,https://web.archive.org/web/20260401000354/https://www.aweber.com/pricing.htm
+2026-05,aweber,1000,Lite,25.0,monthly,https://web.archive.org/web/20260501171514/https://www.aweber.com/pricing.htm
+2026-06,aweber,1000,Lite,25.0,monthly,https://web.archive.org/web/20260602034749/https://www.aweber.com/pricing.htm
+2026-07,aweber,1000,Lite,25.0,monthly,https://web.archive.org/web/20260701153532/https://www.aweber.com/pricing.htm
+2026-08,aweber,1000,Lite,25.0,monthly,https://web.archive.org/web/20260803145824/https://www.aweber.com/pricing.htm
+2026-09,aweber,1000,Lite,25.0,monthly,https://web.archive.org/web/20260901103733/https://www.aweber.com/pricing.htm
+2026-10,aweber,1000,Lite,25.0,monthly,https://web.archive.org/web/20261001003508/https://www.aweber.com/pricing.htm
+2026-11,aweber,1000,Lite,25.0,monthly,https://web.archive.org/web/20261101000429/https://www.aweber.com/pricing.htm
+2024-08,aweber,10000,Lite,100.0,monthly,https://web.archive.org/web/20240802034508/https://www.aweber.com/pricing.htm
+2024-09,aweber,10000,Lite,100.0,monthly,https://web.archive.org/web/20240906220337/https://www.aweber.com/pricing.htm
+2024-10,aweber,10000,Lite,100.0,monthly,https://web.archive.org/web/20241001095802/https://www.aweber.com/pricing.htm
+2024-11,aweber,10000,Lite,100.0,monthly,https://web.archive.org/web/20241107034840/https://www.aweber.com/pricing.htm
+2024-12,aweber,10000,Lite,100.0,monthly,https://web.archive.org/web/20241211125838/https://www.aweber.com/pricing.htm
+2025-01,aweber,10000,Lite,100.0,monthly,https://web.archive.org/web/20250109202218/https://www.aweber.com:443/pricing.htm
+2025-02,aweber,10000,Lite,100.0,monthly,https://web.archive.org/web/20250201022427/https://www.aweber.com/pricing.htm
+2025-03,aweber,10000,Lite,100.0,monthly,https://web.archive.org/web/20250318124705/https://www.aweber.com/pricing.htm
+2025-04,aweber,10000,Lite,100.0,monthly,https://web.archive.org/web/20250413204622/https://www.aweber.com/pricing.htm
+2025-05,aweber,10000,Lite,100.0,monthly,https://web.archive.org/web/20250503011122/https://www.aweber.com/pricing.htm
+2025-06,aweber,10000,Lite,100.0,monthly,https://web.archive.org/web/20250606222729/https://www.aweber.com/pricing.htm
+2025-07,aweber,10000,Lite,100.0,monthly,https://web.archive.org/web/20250715152608/https://www.aweber.com/pricing.htm
+2025-08,aweber,10000,Lite,100.0,monthly,https://web.archive.org/web/20250802233418/https://www.aweber.com/pricing.htm
+2025-09,aweber,10000,Lite,100.0,monthly,https://web.archive.org/web/20250906102955/https://www.aweber.com/pricing.htm
+2025-10,aweber,10000,Lite,100.0,monthly,https://web.archive.org/web/20251001014620/https://www.aweber.com/pricing.htm
+2025-11,aweber,10000,Lite,100.0,monthly,https://web.archive.org/web/20251102040810/https://www.aweber.com/pricing.htm
+2025-12,aweber,10000,Lite,100.0,monthly,https://web.archive.org/web/20251201013950/https://www.aweber.com/pricing.htm
+2026-01,aweber,10000,Lite,100.0,monthly,https://web.archive.org/web/20260101044921/https://www.aweber.com/pricing.htm
+2026-02,aweber,10000,Lite,100.0,monthly,https://web.archive.org/web/20260201005030/https://www.aweber.com/pricing.htm
+2026-03,aweber,10000,Lite,100.0,monthly,https://web.archive.org/web/20260301012958/https://www.aweber.com/pricing.htm
+2026-04,aweber,10000,Lite,100.0,monthly,https://web.archive.org/web/20260401000354/https://www.aweber.com/pricing.htm
+2026-05,aweber,10000,Lite,100.0,monthly,https://web.archive.org/web/20260501171514/https://www.aweber.com/pricing.htm
+2026-06,aweber,10000,Lite,100.0,monthly,https://web.archive.org/web/20260602034749/https://www.aweber.com/pricing.htm
+2026-07,aweber,10000,Lite,100.0,monthly,https://web.archive.org/web/20260701153532/https://www.aweber.com/pricing.htm
+2026-08,aweber,10000,Lite,100.0,monthly,https://web.archive.org/web/20260803145824/https://www.aweber.com/pricing.htm
+2026-09,aweber,10000,Lite,100.0,monthly,https://web.archive.org/web/20260901103733/https://www.aweber.com/pricing.htm
+2026-10,aweber,10000,Lite,100.0,monthly,https://web.archive.org/web/20261001003508/https://www.aweber.com/pricing.htm
+2026-11,aweber,10000,Lite,100.0,monthly,https://web.archive.org/web/20261101000429/https://www.aweber.com/pricing.htm
+2023-10,beehiiv,1000,Grow,42.0,yearly,https://web.archive.org/web/20231003193654/https://www.beehiiv.com/pricing
+2023-11,beehiiv,1000,Grow,42.0,yearly,https://web.archive.org/web/20231128004517/https://www.beehiiv.com/pricing
+2023-12,beehiiv,1000,Grow,42.0,yearly,https://web.archive.org/web/20231205095546/https://www.beehiiv.com/pricing
+2024-01,beehiiv,1000,Grow,42.0,yearly,https://web.archive.org/web/20240117012440/https://www.beehiiv.com/pricing
+2024-02,beehiiv,1000,Grow,42.0,yearly,https://web.archive.org/web/20240225131304/https://www.beehiiv.com/pricing
+2024-03,beehiiv,1000,Grow,42.0,yearly,https://web.archive.org/web/20240305150032/https://www.beehiiv.com/pricing
+2024-07,beehiiv,1000,Scale,39.0,monthly,https://web.archive.org/web/20240703080102/https://www.beehiiv.com/pricing
+2024-08,beehiiv,1000,Scale,39.0,monthly,https://web.archive.org/web/20240803234523/https://www.beehiiv.com/pricing
+2024-09,beehiiv,1000,Scale,39.0,monthly,https://web.archive.org/web/20240903075951/https://www.beehiiv.com/pricing
+2024-10,beehiiv,1000,Scale,39.0,monthly,https://web.archive.org/web/20241004074556/https://www.beehiiv.com/pricing
+2024-11,beehiiv,1000,Scale,39.0,monthly,https://web.archive.org/web/20241117062242/https://www.beehiiv.com/pricing
+2025-09,beehiiv,1000,Scale,43.08,yearly,https://web.archive.org/web/20250903032438/https://www.beehiiv.com/pricing
+2025-10,beehiiv,1000,Scale,43.08,yearly,https://web.archive.org/web/20251008224732/https://www.beehiiv.com/pricing
+2025-11,beehiiv,1000,Scale,43.08,yearly,https://web.archive.org/web/20251105235032/https://www.beehiiv.com/pricing
+2025-12,beehiiv,1000,Scale,43.08,yearly,https://web.archive.org/web/20251205215951/https://www.beehiiv.com/pricing
+2026-01,beehiiv,1000,Scale,43.08,yearly,https://web.archive.org/web/20260109022816/https://www.beehiiv.com/pricing
+2026-02,beehiiv,1000,Scale,43.08,yearly,https://web.archive.org/web/20260214142633/https://www.beehiiv.com/pricing
+2026-03,beehiiv,1000,Scale,43.08,yearly,https://web.archive.org/web/20260310122407/https://www.beehiiv.com/pricing
+2026-04,beehiiv,1000,Scale,43.08,yearly,https://web.archive.org/web/20260411153047/https://www.beehiiv.com/pricing
+2026-05,beehiiv,1000,Scale,43.08,yearly,https://web.archive.org/web/20260507001405/https://www.beehiiv.com/pricing
+2026-08,beehiiv,1000,Scale,43.08,yearly,https://web.archive.org/web/20260803061645/https://www.beehiiv.com/pricing
+2026-09,beehiiv,1000,Scale,43.08,yearly,https://web.archive.org/web/20260901074419/https://www.beehiiv.com/pricing
+2026-10,beehiiv,1000,Scale,43.08,yearly,https://web.archive.org/web/20261001094544/https://www.beehiiv.com/pricing
+2026-11,beehiiv,1000,Lite,49.0,yearly,https://web.archive.org/web/20261102082511/https://www.beehiiv.com/pricing
+2023-10,beehiiv,10000,Grow,42.0,yearly,https://web.archive.org/web/20231003193654/https://www.beehiiv.com/pricing
+2023-11,beehiiv,10000,Grow,42.0,yearly,https://web.archive.org/web/20231128004517/https://www.beehiiv.com/pricing
+2023-12,beehiiv,10000,Grow,42.0,yearly,https://web.archive.org/web/20231205095546/https://www.beehiiv.com/pricing
+2024-01,beehiiv,10000,Grow,42.0,yearly,https://web.archive.org/web/20240117012440/https://www.beehiiv.com/pricing
+2024-02,beehiiv,10000,Grow,42.0,yearly,https://web.archive.org/web/20240225131304/https://www.beehiiv.com/pricing
+2024-03,beehiiv,10000,Grow,42.0,yearly,https://web.archive.org/web/20240305150032/https://www.beehiiv.com/pricing
+2025-10,benchmark,1000,Pro,37.0,monthly,https://web.archive.org/web/20251010161750/https://www.benchmarkemail.com/pricing/
+2025-12,benchmark,1000,Pro,37.0,monthly,https://web.archive.org/web/20251207161050/https://www.benchmarkemail.com/pricing/
+2026-01,benchmark,1000,Pro,37.0,monthly,https://web.archive.org/web/20260128231631/https://www.benchmarkemail.com/pricing/
+2026-02,benchmark,1000,Pro,37.0,monthly,https://web.archive.org/web/20260209020050/https://www.benchmarkemail.com/pricing/
+2026-04,benchmark,1000,Pro,19.0,monthly,https://web.archive.org/web/20260413153855/https://www.benchmarkemail.com/Pricing/
+2026-05,benchmark,1000,Pro,19.0,monthly,https://web.archive.org/web/20260510173035/https://www.benchmarkemail.com/pricing/
+2026-06,benchmark,1000,Pro,19.0,monthly,https://web.archive.org/web/20260611070629/https://www.benchmarkemail.com/pricing/
+2026-07,benchmark,1000,Pro,19.0,monthly,https://web.archive.org/web/20260710075515/https://www.benchmarkemail.com/pricing/
+2026-08,benchmark,1000,Pro,19.0,monthly,https://web.archive.org/web/20260810022628/https://www.benchmarkemail.com/pricing/
+2026-10,benchmark,1000,Pro,19.0,monthly,https://web.archive.org/web/20261009024850/https://www.benchmarkemail.com/pricing/
+2025-10,benchmark,10000,Pro,93.0,monthly,https://web.archive.org/web/20251010161750/https://www.benchmarkemail.com/pricing/
+2025-12,benchmark,10000,Pro,93.0,monthly,https://web.archive.org/web/20251207161050/https://www.benchmarkemail.com/pricing/
+2026-01,benchmark,10000,Pro,93.0,monthly,https://web.archive.org/web/20260128231631/https://www.benchmarkemail.com/pricing/
+2026-02,benchmark,10000,Pro,93.0,monthly,https://web.archive.org/web/20260209020050/https://www.benchmarkemail.com/pricing/
+2026-04,benchmark,10000,Pro,93.0,monthly,https://web.archive.org/web/20260413153855/https://www.benchmarkemail.com/Pricing/
+2026-05,benchmark,10000,Pro,93.0,monthly,https://web.archive.org/web/20260510173035/https://www.benchmarkemail.com/pricing/
+2026-06,benchmark,10000,Pro,93.0,monthly,https://web.archive.org/web/20260611070629/https://www.benchmarkemail.com/pricing/
+2026-07,benchmark,10000,Pro,93.0,monthly,https://web.archive.org/web/20260710075515/https://www.benchmarkemail.com/pricing/
+2026-08,benchmark,10000,Pro,93.0,monthly,https://web.archive.org/web/20260810022628/https://www.benchmarkemail.com/pricing/
+2026-10,benchmark,10000,Pro,93.0,monthly,https://web.archive.org/web/20261009024850/https://www.benchmarkemail.com/pricing/
+2026-08,brevo,1000,Starter,9.0,monthly,https://web.archive.org/web/20260819160424/https://pricing-backend.brevo.com/public/pricing/api/plans/all?currency=USD
+2026-09,brevo,1000,Starter,9.0,monthly,https://web.archive.org/web/20260902014228/https://pricing-backend.brevo.com/public/pricing/api/plans/all?currency=USD
+2026-10,brevo,1000,Starter,9.0,monthly,https://web.archive.org/web/20261003063104/https://pricing-backend.brevo.com/public/pricing/api/plans/all?currency=USD
+2026-11,brevo,1000,Starter,9.0,monthly,https://web.archive.org/web/20261102040734/https://pricing-backend.brevo.com/public/pricing/api/plans/all?currency=USD
+2026-08,brevo,10000,Starter,46.0,monthly,https://web.archive.org/web/20260819160424/https://pricing-backend.brevo.com/public/pricing/api/plans/all?currency=USD
+2026-09,brevo,10000,Starter,46.0,monthly,https://web.archive.org/web/20260902014228/https://pricing-backend.brevo.com/public/pricing/api/plans/all?currency=USD
+2026-10,brevo,10000,Starter,46.0,monthly,https://web.archive.org/web/20261003063104/https://pricing-backend.brevo.com/public/pricing/api/plans/all?currency=USD
+2026-11,brevo,10000,Starter,46.0,monthly,https://web.archive.org/web/20261102040734/https://pricing-backend.brevo.com/public/pricing/api/plans/all?currency=USD
+2023-02,drip,1000,Email,39.0,monthly,https://web.archive.org/web/20230206090725/https://www.drip.com/pricing
+2023-03,drip,1000,Email,39.0,monthly,https://web.archive.org/web/20230306152852/https://www.drip.com/pricing
+2023-06,drip,1000,Email,39.0,monthly,https://web.archive.org/web/20230607073745/https://www.drip.com/pricing
+2023-08,drip,1000,Email,39.0,monthly,https://web.archive.org/web/20230820031508/https://www.drip.com/pricing
+2023-11,drip,1000,Email,39.0,monthly,https://web.archive.org/web/20231128175615/https://www.drip.com/pricing
+2023-12,drip,1000,Email,39.0,monthly,https://web.archive.org/web/20231203141916/https://www.drip.com/pricing
+2024-01,drip,1000,Email,39.0,monthly,https://web.archive.org/web/20240125182330/https://www.drip.com/pricing
+2024-04,drip,1000,Email,39.0,monthly,https://web.archive.org/web/20240407144957/https://www.drip.com/pricing
+2024-05,drip,1000,Email,39.0,monthly,https://web.archive.org/web/20240518163519/https://www.drip.com/pricing
+2024-06,drip,1000,Email,39.0,monthly,https://web.archive.org/web/20240621073830/https://www.drip.com/pricing
+2024-07,drip,1000,Email,39.0,monthly,https://web.archive.org/web/20240715083523/https://www.drip.com/pricing
+2024-08,drip,1000,Email,39.0,monthly,https://web.archive.org/web/20240815121351/https://www.drip.com/pricing
+2024-09,drip,1000,Email,39.0,monthly,https://web.archive.org/web/20240901121643/https://www.drip.com/pricing
+2024-10,drip,1000,Email,39.0,monthly,https://web.archive.org/web/20241010171416/https://www.drip.com/pricing
+2024-11,drip,1000,Email,39.0,monthly,https://web.archive.org/web/20241113053156/https://www.drip.com/pricing
+2024-12,drip,1000,Email,39.0,monthly,https://web.archive.org/web/20241202051114/https://www.drip.com/pricing
+2025-01,drip,1000,Email,39.0,monthly,https://web.archive.org/web/20250102091629/https://www.drip.com/pricing
+2025-02,drip,1000,Email,39.0,monthly,https://web.archive.org/web/20250224172646/https://www.drip.com/pricing
+2025-06,drip,1000,Email,39.0,monthly,https://web.archive.org/web/20250605022058/https://www.drip.com/pricing
+2025-08,drip,1000,Email,39.0,monthly,https://web.archive.org/web/20250804114418/https://www.drip.com/pricing
+2025-09,drip,1000,Email,39.0,monthly,https://web.archive.org/web/20250916195732/https://www.drip.com/pricing
+2025-10,drip,1000,Email,39.0,monthly,https://web.archive.org/web/20251005220920/https://www.drip.com/pricing
+2025-11,drip,1000,Email,39.0,monthly,https://web.archive.org/web/20251122013840/https://www.drip.com/pricing
+2026-02,drip,1000,Email,39.0,monthly,https://web.archive.org/web/20260216203624/https://www.drip.com/pricing
+2026-03,drip,1000,Email,39.0,monthly,https://web.archive.org/web/20260311183300/https://www.drip.com/pricing
+2026-11,drip,1000,Email,39.0,monthly,https://web.archive.org/web/20261110074747/https://www.drip.com/pricing
+2023-02,drip,10000,Email,154.0,monthly,https://web.archive.org/web/20230206090725/https://www.drip.com/pricing
+2023-03,drip,10000,Email,154.0,monthly,https://web.archive.org/web/20230306152852/https://www.drip.com/pricing
+2023-06,drip,10000,Email,154.0,monthly,https://web.archive.org/web/20230607073745/https://www.drip.com/pricing
+2023-08,drip,10000,Email,154.0,monthly,https://web.archive.org/web/20230820031508/https://www.drip.com/pricing
+2023-11,drip,10000,Email,154.0,monthly,https://web.archive.org/web/20231128175615/https://www.drip.com/pricing
+2023-12,drip,10000,Email,154.0,monthly,https://web.archive.org/web/20231203141916/https://www.drip.com/pricing
+2024-01,drip,10000,Email,154.0,monthly,https://web.archive.org/web/20240125182330/https://www.drip.com/pricing
+2024-04,drip,10000,Email,154.0,monthly,https://web.archive.org/web/20240407144957/https://www.drip.com/pricing
+2024-05,drip,10000,Email,154.0,monthly,https://web.archive.org/web/20240518163519/https://www.drip.com/pricing
+2024-06,drip,10000,Email,154.0,monthly,https://web.archive.org/web/20240621073830/https://www.drip.com/pricing
+2024-07,drip,10000,Email,154.0,monthly,https://web.archive.org/web/20240715083523/https://www.drip.com/pricing
+2024-08,drip,10000,Email,154.0,monthly,https://web.archive.org/web/20240815121351/https://www.drip.com/pricing
+2024-09,drip,10000,Email,154.0,monthly,https://web.archive.org/web/20240901121643/https://www.drip.com/pricing
+2024-10,drip,10000,Email,154.0,monthly,https://web.archive.org/web/20241010171416/https://www.drip.com/pricing
+2024-11,drip,10000,Email,154.0,monthly,https://web.archive.org/web/20241113053156/https://www.drip.com/pricing
+2024-12,drip,10000,Email,154.0,monthly,https://web.archive.org/web/20241202051114/https://www.drip.com/pricing
+2025-01,drip,10000,Email,154.0,monthly,https://web.archive.org/web/20250102091629/https://www.drip.com/pricing
+2025-02,drip,10000,Email,154.0,monthly,https://web.archive.org/web/20250224172646/https://www.drip.com/pricing
+2025-06,drip,10000,Email,154.0,monthly,https://web.archive.org/web/20250605022058/https://www.drip.com/pricing
+2025-08,drip,10000,Email,154.0,monthly,https://web.archive.org/web/20250804114418/https://www.drip.com/pricing
+2025-09,drip,10000,Email,154.0,monthly,https://web.archive.org/web/20250916195732/https://www.drip.com/pricing
+2025-10,drip,10000,Email,154.0,monthly,https://web.archive.org/web/20251005220920/https://www.drip.com/pricing
+2025-11,drip,10000,Email,154.0,monthly,https://web.archive.org/web/20251122013840/https://www.drip.com/pricing
+2026-02,drip,10000,Email,154.0,monthly,https://web.archive.org/web/20260216203624/https://www.drip.com/pricing
+2026-03,drip,10000,Email,154.0,monthly,https://web.archive.org/web/20260311183300/https://www.drip.com/pricing
+2026-11,drip,10000,Email,154.0,monthly,https://web.archive.org/web/20261110074747/https://www.drip.com/pricing
+2023-01,emailoctopus,1000,Pro,10.0,monthly,https://web.archive.org/web/20230129002836/https://emailoctopus.com/pricing
+2023-02,emailoctopus,1000,Pro,10.0,monthly,https://web.archive.org/web/20230226203454/https://emailoctopus.com/pricing
+2023-03,emailoctopus,1000,Pro,10.0,monthly,https://web.archive.org/web/20230306183556/https://emailoctopus.com/pricing
+2023-04,emailoctopus,1000,Pro,10.0,monthly,https://web.archive.org/web/20230402034436/https://emailoctopus.com/pricing
+2023-06,emailoctopus,1000,Pro,10.0,monthly,https://web.archive.org/web/20230611015509/https://emailoctopus.com/pricing
+2023-08,emailoctopus,1000,Pro,10.0,monthly,https://web.archive.org/web/20230802133815/https://emailoctopus.com/pricing
+2023-09,emailoctopus,1000,Pro,10.0,monthly,https://web.archive.org/web/20230903071900/https://emailoctopus.com/pricing
+2023-10,emailoctopus,1000,Pro,10.0,monthly,https://web.archive.org/web/20231003193655/https://emailoctopus.com/pricing
+2023-11,emailoctopus,1000,Pro,10.0,monthly,https://web.archive.org/web/20231128213027/https://emailoctopus.com/pricing
+2023-12,emailoctopus,1000,Pro,10.0,monthly,https://web.archive.org/web/20231206152733/https://emailoctopus.com/pricing
+2024-02,emailoctopus,1000,Pro,10.0,monthly,https://web.archive.org/web/20240229223143/https://emailoctopus.com/pricing
+2024-03,emailoctopus,1000,Pro,10.0,monthly,https://web.archive.org/web/20240306165139/https://emailoctopus.com/pricing
+2024-04,emailoctopus,1000,Pro,12.0,monthly,https://web.archive.org/web/20240420085055/https://emailoctopus.com/pricing
+2024-05,emailoctopus,1000,Pro,12.0,monthly,https://web.archive.org/web/20240501152059/https://emailoctopus.com/pricing
+2024-07,emailoctopus,1000,Pro,12.0,monthly,https://web.archive.org/web/20240723124323/https://emailoctopus.com/pricing
+2024-08,emailoctopus,1000,Pro,12.0,monthly,https://web.archive.org/web/20240814001853/https://emailoctopus.com/pricing
+2024-09,emailoctopus,1000,Pro,12.0,monthly,https://web.archive.org/web/20240910113407/https://emailoctopus.com/pricing
+2024-10,emailoctopus,1000,Pro,12.0,monthly,https://web.archive.org/web/20241025014721/https://emailoctopus.com/pricing
+2024-11,emailoctopus,1000,Pro,12.0,monthly,https://web.archive.org/web/20241107172317/https://emailoctopus.com/pricing
+2024-12,emailoctopus,1000,Pro,12.0,monthly,https://web.archive.org/web/20241203215744/https://emailoctopus.com/pricing
+2025-01,emailoctopus,1000,Pro,12.0,monthly,https://web.archive.org/web/20250124102702/https://emailoctopus.com/pricing
+2025-02,emailoctopus,1000,Pro,12.0,monthly,https://web.archive.org/web/20250207030409/https://emailoctopus.com/pricing
+2025-03,emailoctopus,1000,Pro,12.0,monthly,https://web.archive.org/web/20250306072900/https://emailoctopus.com/pricing
+2025-04,emailoctopus,1000,Pro,12.0,monthly,https://web.archive.org/web/20250421220014/https://emailoctopus.com/pricing
+2025-05,emailoctopus,1000,Pro,12.0,monthly,https://web.archive.org/web/20250530154211/https://emailoctopus.com/pricing
+2025-06,emailoctopus,1000,Pro,12.0,monthly,https://web.archive.org/web/20250630113803/https://emailoctopus.com/pricing
+2025-07,emailoctopus,1000,Pro,12.0,monthly,https://web.archive.org/web/20250701143443/https://emailoctopus.com/pricing
+2025-08,emailoctopus,1000,Pro,12.0,monthly,https://web.archive.org/web/20250804165755/https://emailoctopus.com/pricing
+2025-09,emailoctopus,1000,Pro,12.0,monthly,https://web.archive.org/web/20250901024749/https://emailoctopus.com/pricing
+2025-10,emailoctopus,1000,Pro,12.0,monthly,https://web.archive.org/web/20251018144520/https://emailoctopus.com/pricing
+2025-11,emailoctopus,1000,Pro,13.5,monthly,https://web.archive.org/web/20251116220252/https://emailoctopus.com/pricing
+2026-01,emailoctopus,1000,Pro,13.5,monthly,https://web.archive.org/web/20260105194639/https://emailoctopus.com/pricing
+2026-02,emailoctopus,1000,Pro,13.5,monthly,https://web.archive.org/web/20260228063536/https://emailoctopus.com/pricing
+2026-03,emailoctopus,1000,Pro,13.5,monthly,https://web.archive.org/web/20260310141228/https://emailoctopus.com/pricing
+2026-04,emailoctopus,1000,Pro,13.5,monthly,https://web.archive.org/web/20260418052102/https://emailoctopus.com/pricing
+2026-05,emailoctopus,1000,Pro,13.5,monthly,https://web.archive.org/web/20260512033302/https://emailoctopus.com/pricing
+2026-06,emailoctopus,1000,Pro,13.5,monthly,https://web.archive.org/web/20260606052907/https://emailoctopus.com/pricing
+2026-07,emailoctopus,1000,Pro,13.5,monthly,https://web.archive.org/web/20260715135827/https://emailoctopus.com/pricing
+2026-08,emailoctopus,1000,Pro,13.5,monthly,https://web.archive.org/web/20260803203341/https://emailoctopus.com/pricing
+2026-09,emailoctopus,1000,Pro,13.5,monthly,https://web.archive.org/web/20260924101757/https://emailoctopus.com/pricing
+2026-10,emailoctopus,1000,Pro,13.5,monthly,https://web.archive.org/web/20261022131128/https://emailoctopus.com/pricing
+2026-11,emailoctopus,1000,Pro,13.5,monthly,https://web.archive.org/web/20261104054704/https://emailoctopus.com/pricing
+2023-01,emailoctopus,10000,Pro,36.0,monthly,https://web.archive.org/web/20230129002836/https://emailoctopus.com/pricing
+2023-02,emailoctopus,10000,Pro,36.0,monthly,https://web.archive.org/web/20230226203454/https://emailoctopus.com/pricing
+2023-03,emailoctopus,10000,Pro,36.0,monthly,https://web.archive.org/web/20230306183556/https://emailoctopus.com/pricing
+2023-04,emailoctopus,10000,Pro,36.0,monthly,https://web.archive.org/web/20230402034436/https://emailoctopus.com/pricing
+2023-06,emailoctopus,10000,Pro,36.0,monthly,https://web.archive.org/web/20230611015509/https://emailoctopus.com/pricing
+2023-08,emailoctopus,10000,Pro,36.0,monthly,https://web.archive.org/web/20230802133815/https://emailoctopus.com/pricing
+2023-09,emailoctopus,10000,Pro,36.0,monthly,https://web.archive.org/web/20230903071900/https://emailoctopus.com/pricing
+2023-10,emailoctopus,10000,Pro,36.0,monthly,https://web.archive.org/web/20231003193655/https://emailoctopus.com/pricing
+2023-11,emailoctopus,10000,Pro,36.0,monthly,https://web.archive.org/web/20231128213027/https://emailoctopus.com/pricing
+2023-12,emailoctopus,10000,Pro,36.0,monthly,https://web.archive.org/web/20231206152733/https://emailoctopus.com/pricing
+2024-02,emailoctopus,10000,Pro,36.0,monthly,https://web.archive.org/web/20240229223143/https://emailoctopus.com/pricing
+2024-03,emailoctopus,10000,Pro,36.0,monthly,https://web.archive.org/web/20240306165139/https://emailoctopus.com/pricing
+2024-04,emailoctopus,10000,Pro,40.0,monthly,https://web.archive.org/web/20240420085055/https://emailoctopus.com/pricing
+2024-05,emailoctopus,10000,Pro,40.0,monthly,https://web.archive.org/web/20240501152059/https://emailoctopus.com/pricing
+2024-07,emailoctopus,10000,Pro,40.0,monthly,https://web.archive.org/web/20240723124323/https://emailoctopus.com/pricing
+2024-08,emailoctopus,10000,Pro,40.0,monthly,https://web.archive.org/web/20240814001853/https://emailoctopus.com/pricing
+2024-09,emailoctopus,10000,Pro,40.0,monthly,https://web.archive.org/web/20240910113407/https://emailoctopus.com/pricing
+2024-10,emailoctopus,10000,Pro,40.0,monthly,https://web.archive.org/web/20241025014721/https://emailoctopus.com/pricing
+2024-11,emailoctopus,10000,Pro,40.0,monthly,https://web.archive.org/web/20241107172317/https://emailoctopus.com/pricing
+2024-12,emailoctopus,10000,Pro,40.0,monthly,https://web.archive.org/web/20241203215744/https://emailoctopus.com/pricing
+2025-01,emailoctopus,10000,Pro,40.0,monthly,https://web.archive.org/web/20250124102702/https://emailoctopus.com/pricing
+2025-02,emailoctopus,10000,Pro,40.0,monthly,https://web.archive.org/web/20250207030409/https://emailoctopus.com/pricing
+2025-03,emailoctopus,10000,Pro,40.0,monthly,https://web.archive.org/web/20250306072900/https://emailoctopus.com/pricing
+2025-04,emailoctopus,10000,Pro,40.0,monthly,https://web.archive.org/web/20250421220014/https://emailoctopus.com/pricing
+2025-05,emailoctopus,10000,Pro,40.0,monthly,https://web.archive.org/web/20250530154211/https://emailoctopus.com/pricing
+2025-06,emailoctopus,10000,Pro,40.0,monthly,https://web.archive.org/web/20250630113803/https://emailoctopus.com/pricing
+2025-07,emailoctopus,10000,Pro,40.0,monthly,https://web.archive.org/web/20250701143443/https://emailoctopus.com/pricing
+2025-08,emailoctopus,10000,Pro,40.0,monthly,https://web.archive.org/web/20250804165755/https://emailoctopus.com/pricing
+2025-09,emailoctopus,10000,Pro,40.0,monthly,https://web.archive.org/web/20250901024749/https://emailoctopus.com/pricing
+2025-10,emailoctopus,10000,Pro,40.0,monthly,https://web.archive.org/web/20251018144520/https://emailoctopus.com/pricing
+2025-11,emailoctopus,10000,Pro,44.5,monthly,https://web.archive.org/web/20251116220252/https://emailoctopus.com/pricing
+2026-01,emailoctopus,10000,Pro,44.5,monthly,https://web.archive.org/web/20260105194639/https://emailoctopus.com/pricing
+2026-02,emailoctopus,10000,Pro,44.5,monthly,https://web.archive.org/web/20260228063536/https://emailoctopus.com/pricing
+2026-03,emailoctopus,10000,Pro,44.5,monthly,https://web.archive.org/web/20260310141228/https://emailoctopus.com/pricing
+2026-04,emailoctopus,10000,Pro,44.5,monthly,https://web.archive.org/web/20260418052102/https://emailoctopus.com/pricing
+2026-05,emailoctopus,10000,Pro,44.5,monthly,https://web.archive.org/web/20260512033302/https://emailoctopus.com/pricing
+2026-06,emailoctopus,10000,Pro,44.5,monthly,https://web.archive.org/web/20260606052907/https://emailoctopus.com/pricing
+2026-07,emailoctopus,10000,Pro,44.5,monthly,https://web.archive.org/web/20260715135827/https://emailoctopus.com/pricing
+2026-08,emailoctopus,10000,Pro,44.5,monthly,https://web.archive.org/web/20260803203341/https://emailoctopus.com/pricing
+2026-09,emailoctopus,10000,Pro,44.5,monthly,https://web.archive.org/web/20260924101757/https://emailoctopus.com/pricing
+2026-10,emailoctopus,10000,Pro,44.5,monthly,https://web.archive.org/web/20261022131128/https://emailoctopus.com/pricing
+2026-11,emailoctopus,10000,Pro,44.5,monthly,https://web.archive.org/web/20261104054704/https://emailoctopus.com/pricing
+2023-02,flodesk,1000,Email,35.0,yearly,https://web.archive.org/web/20230224075117/https://flodesk.com/pricing
+2023-03,flodesk,1000,Email,35.0,yearly,https://web.archive.org/web/20230325221115/https://flodesk.com/pricing
+2023-04,flodesk,1000,Email,35.0,yearly,https://web.archive.org/web/20230430173415/https://flodesk.com/pricing
+2023-05,flodesk,1000,Email,35.0,yearly,https://web.archive.org/web/20230523215814/https://flodesk.com/pricing
+2023-07,flodesk,1000,Email,35.0,yearly,https://web.archive.org/web/20230710003234/https://flodesk.com/pricing
+2023-10,flodesk,1000,Email,35.0,yearly,https://web.archive.org/web/20231004140053/https://flodesk.com/pricing
+2023-11,flodesk,1000,Email,35.0,yearly,https://web.archive.org/web/20231108192145/https://flodesk.com/pricing
+2024-04,flodesk,1000,Email,35.0,yearly,https://web.archive.org/web/20240408065658/https://flodesk.com/pricing
+2024-07,flodesk,1000,Email,35.0,yearly,https://web.archive.org/web/20240716021911/https://flodesk.com/pricing
+2024-11,flodesk,1000,Email,35.0,yearly,https://web.archive.org/web/20241108061654/https://flodesk.com/pricing
+2025-01,flodesk,1000,Email,35.0,yearly,https://web.archive.org/web/20250103200257/https://flodesk.com/pricing
+2025-02,flodesk,1000,Email,35.0,yearly,https://web.archive.org/web/20250214234316/https://flodesk.com/pricing
+2025-04,flodesk,1000,Email,35.0,yearly,https://web.archive.org/web/20250427010108/https://flodesk.com/pricing
+2025-05,flodesk,1000,Email,35.0,yearly,https://web.archive.org/web/20250508133937/https://flodesk.com/pricing
+2026-01,flodesk,1000,Lite,25.0,monthly,https://web.archive.org/web/20260105075858/https://flodesk.com/pricing
+2026-02,flodesk,1000,Lite,25.0,monthly,https://web.archive.org/web/20260204023658/https://flodesk.com/pricing
+2026-03,flodesk,1000,Lite,25.0,monthly,https://web.archive.org/web/20260306080554/https://flodesk.com/pricing
+2026-04,flodesk,1000,Lite,25.0,monthly,https://web.archive.org/web/20260424020802/https://flodesk.com/pricing
+2026-07,flodesk,1000,Lite,25.0,monthly,https://web.archive.org/web/20260720160102/https://flodesk.com/pricing
+2026-08,flodesk,1000,Lite,25.0,monthly,https://web.archive.org/web/20260810234042/https://flodesk.com/pricing
+2026-09,flodesk,1000,Lite,25.0,monthly,https://web.archive.org/web/20260915101448/https://flodesk.com/pricing
+2026-10,flodesk,1000,Lite,25.0,monthly,https://web.archive.org/web/20261003055221/https://flodesk.com/pricing
+2026-11,flodesk,1000,Lite,25.0,monthly,https://web.archive.org/web/20261107055318/https://flodesk.com/pricing
+2023-02,flodesk,10000,Email,35.0,yearly,https://web.archive.org/web/20230224075117/https://flodesk.com/pricing
+2023-03,flodesk,10000,Email,35.0,yearly,https://web.archive.org/web/20230325221115/https://flodesk.com/pricing
+2023-04,flodesk,10000,Email,35.0,yearly,https://web.archive.org/web/20230430173415/https://flodesk.com/pricing
+2023-05,flodesk,10000,Email,35.0,yearly,https://web.archive.org/web/20230523215814/https://flodesk.com/pricing
+2023-07,flodesk,10000,Email,35.0,yearly,https://web.archive.org/web/20230710003234/https://flodesk.com/pricing
+2023-10,flodesk,10000,Email,35.0,yearly,https://web.archive.org/web/20231004140053/https://flodesk.com/pricing
+2023-11,flodesk,10000,Email,35.0,yearly,https://web.archive.org/web/20231108192145/https://flodesk.com/pricing
+2024-04,flodesk,10000,Email,35.0,yearly,https://web.archive.org/web/20240408065658/https://flodesk.com/pricing
+2024-07,flodesk,10000,Email,35.0,yearly,https://web.archive.org/web/20240716021911/https://flodesk.com/pricing
+2024-11,flodesk,10000,Email,35.0,yearly,https://web.archive.org/web/20241108061654/https://flodesk.com/pricing
+2025-01,flodesk,10000,Email,35.0,yearly,https://web.archive.org/web/20250103200257/https://flodesk.com/pricing
+2025-02,flodesk,10000,Email,35.0,yearly,https://web.archive.org/web/20250214234316/https://flodesk.com/pricing
+2025-04,flodesk,10000,Email,35.0,yearly,https://web.archive.org/web/20250427010108/https://flodesk.com/pricing
+2025-05,flodesk,10000,Email,35.0,yearly,https://web.archive.org/web/20250508133937/https://flodesk.com/pricing
+2026-01,flodesk,10000,Lite,72.0,monthly,https://web.archive.org/web/20260105075858/https://flodesk.com/pricing
+2026-02,flodesk,10000,Lite,72.0,monthly,https://web.archive.org/web/20260204023658/https://flodesk.com/pricing
+2026-03,flodesk,10000,Lite,72.0,monthly,https://web.archive.org/web/20260306080554/https://flodesk.com/pricing
+2026-04,flodesk,10000,Lite,72.0,monthly,https://web.archive.org/web/20260424020802/https://flodesk.com/pricing
+2026-07,flodesk,10000,Lite,72.0,monthly,https://web.archive.org/web/20260720160102/https://flodesk.com/pricing
+2026-08,flodesk,10000,Lite,72.0,monthly,https://web.archive.org/web/20260810234042/https://flodesk.com/pricing
+2026-09,flodesk,10000,Lite,72.0,monthly,https://web.archive.org/web/20260915101448/https://flodesk.com/pricing
+2026-10,flodesk,10000,Lite,72.0,monthly,https://web.archive.org/web/20261003055221/https://flodesk.com/pricing
+2026-11,flodesk,10000,Lite,72.0,monthly,https://web.archive.org/web/20261107055318/https://flodesk.com/pricing
+2024-04,getresponse,1000,Email Marketing,19.0,monthly,https://web.archive.org/web/20240402135709/https://www.getresponse.com/pricing
+2024-05,getresponse,1000,Email Marketing,19.0,monthly,https://web.archive.org/web/20240501024245/https://www.getresponse.com/pricing
+2024-06,getresponse,1000,Email Marketing,19.0,monthly,https://web.archive.org/web/20240604123208/https://www.getresponse.com/pricing
+2024-07,getresponse,1000,Email Marketing,19.0,monthly,https://web.archive.org/web/20240701033658/https://www.getresponse.com/pricing
+2024-08,getresponse,1000,Email Marketing,19.0,monthly,https://web.archive.org/web/20240801132131/https://www.getresponse.com/pricing
+2024-09,getresponse,1000,Email Marketing,19.0,monthly,https://web.archive.org/web/20240904065820/https://www.getresponse.com/pricing
+2024-10,getresponse,1000,Email Marketing,19.0,monthly,https://web.archive.org/web/20241001205907/https://www.getresponse.com/pricing
+2024-11,getresponse,1000,Email Marketing,19.0,monthly,https://web.archive.org/web/20241101180304/https://www.getresponse.com/pricing
+2024-12,getresponse,1000,Email Marketing,19.0,monthly,https://web.archive.org/web/20241203030228/https://www.getresponse.com/pricing
+2025-01,getresponse,1000,Email Marketing,19.0,monthly,https://web.archive.org/web/20250113223658/https://www.getresponse.com/pricing
+2025-03,getresponse,1000,Starter,19.0,monthly,https://web.archive.org/web/20250316194241/https://www.getresponse.com/pricing
+2025-05,getresponse,1000,Starter,19.0,monthly,https://web.archive.org/web/20250510060625/https://www.getresponse.com/pricing
+2025-06,getresponse,1000,Starter,19.0,monthly,https://web.archive.org/web/20250623131315/https://www.getresponse.com/pricing
+2025-07,getresponse,1000,Starter,19.0,monthly,https://web.archive.org/web/20250711094309/https://www.getresponse.com/pricing
+2025-08,getresponse,1000,Starter,19.0,monthly,https://web.archive.org/web/20250803155118/https://www.getresponse.com/pricing
+2025-09,getresponse,1000,Starter,19.0,monthly,https://web.archive.org/web/20250906100545/https://www.getresponse.com/pricing
+2025-10,getresponse,1000,Starter,19.0,monthly,https://web.archive.org/web/20251006175631/https://www.getresponse.com/pricing
+2025-11,getresponse,1000,Starter,19.0,monthly,https://web.archive.org/web/20251109150056/https://www.getresponse.com/pricing
+2026-01,getresponse,1000,Starter,19.0,monthly,https://web.archive.org/web/20260102105153/https://www.getresponse.com/pricing
+2026-02,getresponse,1000,Starter,19.0,monthly,https://web.archive.org/web/20260217112900/https://www.getresponse.com/pricing
+2026-03,getresponse,1000,Starter,19.0,monthly,https://web.archive.org/web/20260301100625/https://www.getresponse.com/pricing
+2026-04,getresponse,1000,Starter,19.0,monthly,https://web.archive.org/web/20260401131754/https://www.getresponse.com/pricing
+2026-05,getresponse,1000,Starter,19.0,monthly,https://web.archive.org/web/20260520015133/https://www.getresponse.com/pricing
+2026-06,getresponse,1000,Starter,19.0,monthly,https://web.archive.org/web/20260607114215/https://www.getresponse.com/pricing
+2026-07,getresponse,1000,Starter,19.0,monthly,https://web.archive.org/web/20260705192650/https://www.getresponse.com/pricing
+2026-08,getresponse,1000,Starter,19.0,monthly,https://web.archive.org/web/20260801102921/https://www.getresponse.com/pricing
+2026-09,getresponse,1000,Starter,19.0,monthly,https://web.archive.org/web/20260903080159/https://www.getresponse.com/pricing
+2026-10,getresponse,1000,Starter,19.0,monthly,https://web.archive.org/web/20261001050805/https://www.getresponse.com/pricing
+2026-11,getresponse,1000,Starter,19.0,monthly,https://web.archive.org/web/20261102040800/https://www.getresponse.com/pricing
+2024-04,getresponse,10000,Email Marketing,79.0,monthly,https://web.archive.org/web/20240402135709/https://www.getresponse.com/pricing
+2024-05,getresponse,10000,Email Marketing,79.0,monthly,https://web.archive.org/web/20240501024245/https://www.getresponse.com/pricing
+2024-06,getresponse,10000,Email Marketing,79.0,monthly,https://web.archive.org/web/20240604123208/https://www.getresponse.com/pricing
+2024-07,getresponse,10000,Email Marketing,79.0,monthly,https://web.archive.org/web/20240701033658/https://www.getresponse.com/pricing
+2024-08,getresponse,10000,Email Marketing,79.0,monthly,https://web.archive.org/web/20240801132131/https://www.getresponse.com/pricing
+2024-09,getresponse,10000,Email Marketing,79.0,monthly,https://web.archive.org/web/20240904065820/https://www.getresponse.com/pricing
+2024-10,getresponse,10000,Email Marketing,79.0,monthly,https://web.archive.org/web/20241001205907/https://www.getresponse.com/pricing
+2024-11,getresponse,10000,Email Marketing,79.0,monthly,https://web.archive.org/web/20241101180304/https://www.getresponse.com/pricing
+2024-12,getresponse,10000,Email Marketing,79.0,monthly,https://web.archive.org/web/20241203030228/https://www.getresponse.com/pricing
+2025-01,getresponse,10000,Email Marketing,79.0,monthly,https://web.archive.org/web/20250113223658/https://www.getresponse.com/pricing
+2025-03,getresponse,10000,Starter,79.0,monthly,https://web.archive.org/web/20250316194241/https://www.getresponse.com/pricing
+2025-05,getresponse,10000,Starter,79.0,monthly,https://web.archive.org/web/20250510060625/https://www.getresponse.com/pricing
+2025-06,getresponse,10000,Starter,79.0,monthly,https://web.archive.org/web/20250623131315/https://www.getresponse.com/pricing
+2025-07,getresponse,10000,Starter,79.0,monthly,https://web.archive.org/web/20250711094309/https://www.getresponse.com/pricing
+2025-08,getresponse,10000,Starter,79.0,monthly,https://web.archive.org/web/20250803155118/https://www.getresponse.com/pricing
+2025-09,getresponse,10000,Starter,79.0,monthly,https://web.archive.org/web/20250906100545/https://www.getresponse.com/pricing
+2025-10,getresponse,10000,Starter,79.0,monthly,https://web.archive.org/web/20251006175631/https://www.getresponse.com/pricing
+2025-11,getresponse,10000,Starter,79.0,monthly,https://web.archive.org/web/20251109150056/https://www.getresponse.com/pricing
+2026-01,getresponse,10000,Starter,79.0,monthly,https://web.archive.org/web/20260102105153/https://www.getresponse.com/pricing
+2026-02,getresponse,10000,Starter,79.0,monthly,https://web.archive.org/web/20260217112900/https://www.getresponse.com/pricing
+2026-03,getresponse,10000,Starter,79.0,monthly,https://web.archive.org/web/20260301100625/https://www.getresponse.com/pricing
+2026-04,getresponse,10000,Starter,79.0,monthly,https://web.archive.org/web/20260401131754/https://www.getresponse.com/pricing
+2026-05,getresponse,10000,Starter,79.0,monthly,https://web.archive.org/web/20260520015133/https://www.getresponse.com/pricing
+2026-06,getresponse,10000,Starter,79.0,monthly,https://web.archive.org/web/20260607114215/https://www.getresponse.com/pricing
+2026-07,getresponse,10000,Starter,79.0,monthly,https://web.archive.org/web/20260705192650/https://www.getresponse.com/pricing
+2026-08,getresponse,10000,Starter,79.0,monthly,https://web.archive.org/web/20260801102921/https://www.getresponse.com/pricing
+2026-09,getresponse,10000,Starter,79.0,monthly,https://web.archive.org/web/20260903080159/https://www.getresponse.com/pricing
+2026-10,getresponse,10000,Starter,79.0,monthly,https://web.archive.org/web/20261001050805/https://www.getresponse.com/pricing
+2026-11,getresponse,10000,Starter,79.0,monthly,https://web.archive.org/web/20261102040800/https://www.getresponse.com/pricing
+2023-01,ghost,1000,Starter,19.0,monthly,https://web.archive.org/web/20230102222540/https://ghost.org/js/pricing.min.js
+2023-02,ghost,1000,Starter,19.0,monthly,https://web.archive.org/web/20230206050552/https://ghost.org/js/pricing.min.js
+2023-03,ghost,1000,Starter,19.0,monthly,https://web.archive.org/web/20230312234449/https://ghost.org/js/pricing.min.js
+2023-04,ghost,1000,Starter,19.0,monthly,https://web.archive.org/web/20230413132629/https://ghost.org/js/pricing.min.js
+2023-05,ghost,1000,Starter,19.0,monthly,https://web.archive.org/web/20230506184415/https://ghost.org/js/pricing.min.js
+2023-06,ghost,1000,Starter,19.0,monthly,https://web.archive.org/web/20230606160429/https://ghost.org/js/pricing.min.js
+2023-07,ghost,1000,Starter,19.0,monthly,https://web.archive.org/web/20230714070402/https://ghost.org/js/pricing.min.js
+2023-08,ghost,1000,Starter,19.0,monthly,https://web.archive.org/web/20230810184320/https://ghost.org/js/pricing.min.js
+2023-09,ghost,1000,Starter,19.0,monthly,https://web.archive.org/web/20230903093211/https://ghost.org/js/pricing.min.js
+2023-10,ghost,1000,Starter,19.0,monthly,https://web.archive.org/web/20231002114024/https://ghost.org/js/pricing.min.js
+2023-11,ghost,1000,Starter,19.0,monthly,https://web.archive.org/web/20231107053631/https://ghost.org/js/pricing.min.js
+2023-12,ghost,1000,Starter,19.0,monthly,https://web.archive.org/web/20231218200451/https://ghost.org/js/pricing.min.js
+2024-01,ghost,1000,Starter,19.0,monthly,https://web.archive.org/web/20240105015331/https://ghost.org/js/pricing.min.js
+2024-02,ghost,1000,Starter,19.0,monthly,https://web.archive.org/web/20240202042321/https://ghost.org/js/pricing.min.js
+2024-03,ghost,1000,Starter,19.0,monthly,https://web.archive.org/web/20240320023329/https://ghost.org/js/pricing.min.js
+2024-04,ghost,1000,Starter,19.0,monthly,https://web.archive.org/web/20240403035441/https://ghost.org/js/pricing.min.js
+2024-05,ghost,1000,Starter,19.0,monthly,https://web.archive.org/web/20240502174633/https://ghost.org/js/pricing.min.js
+2024-06,ghost,1000,Starter,19.0,monthly,https://web.archive.org/web/20240607192436/https://ghost.org/js/pricing.min.js
+2024-07,ghost,1000,Starter,19.0,monthly,https://web.archive.org/web/20240705235006/https://ghost.org/js/pricing.min.js
+2024-08,ghost,1000,Starter,19.0,monthly,https://web.archive.org/web/20240801103740/https://ghost.org/js/pricing.min.js
+2024-09,ghost,1000,Starter,19.0,monthly,https://web.archive.org/web/20240902231329/https://ghost.org/js/pricing.min.js
+2024-10,ghost,1000,Starter,19.0,monthly,https://web.archive.org/web/20241001184715/https://ghost.org/js/pricing.min.js
+2024-11,ghost,1000,Starter,19.0,monthly,https://web.archive.org/web/20241104174915/https://ghost.org/js/pricing.min.js
+2024-12,ghost,1000,Starter,19.0,monthly,https://web.archive.org/web/20241203054635/https://ghost.org/js/pricing.min.js
+2025-01,ghost,1000,Starter,19.0,monthly,https://web.archive.org/web/20250103103106/https://ghost.org/js/pricing.min.js
+2025-02,ghost,1000,Starter,19.0,monthly,https://web.archive.org/web/20250214014337/https://ghost.org/js/pricing.min.js
+2025-03,ghost,1000,Starter,19.0,monthly,https://web.archive.org/web/20250313070200/https://ghost.org/js/pricing.min.js
+2025-04,ghost,1000,Starter,19.0,monthly,https://web.archive.org/web/20250407163801/https://ghost.org/js/pricing.min.js
+2025-05,ghost,1000,Starter,19.0,monthly,https://web.archive.org/web/20250501023445/https://ghost.org/js/pricing.min.js
+2025-06,ghost,1000,Starter,19.0,monthly,https://web.archive.org/web/20250602090253/https://ghost.org/js/pricing.min.js
+2025-07,ghost,1000,Starter,19.0,monthly,https://web.archive.org/web/20250701113402/https://ghost.org/js/pricing.min.js
+2025-08,ghost,1000,Starter,18.0,monthly,https://web.archive.org/web/20250801005141/https://ghost.org/js/pricing.min.js
+2025-09,ghost,1000,Starter,18.0,monthly,https://web.archive.org/web/20250901002025/https://ghost.org/js/pricing.min.js
+2025-10,ghost,1000,Starter,18.0,monthly,https://web.archive.org/web/20251004202222/https://ghost.org/js/pricing.min.js
+2025-11,ghost,1000,Starter,18.0,monthly,https://web.archive.org/web/20251103201814/https://ghost.org/js/pricing.min.js
+2025-12,ghost,1000,Starter,18.0,monthly,https://web.archive.org/web/20251207181001/https://ghost.org/js/pricing.min.js
+2026-01,ghost,1000,Starter,18.0,monthly,https://web.archive.org/web/20260103203316/https://ghost.org/js/pricing.min.js
+2026-02,ghost,1000,Starter,18.0,monthly,https://web.archive.org/web/20260208145006/https://ghost.org/js/pricing.min.js
+2026-03,ghost,1000,Starter,18.0,monthly,https://web.archive.org/web/20260302034329/https://ghost.org/js/pricing.min.js
+2026-04,ghost,1000,Starter,18.0,monthly,https://web.archive.org/web/20260411172921/https://ghost.org/js/pricing.min.js
+2026-05,ghost,1000,Starter,18.0,monthly,https://web.archive.org/web/20260511110555/https://ghost.org/js/pricing.min.js
+2026-06,ghost,1000,Starter,18.0,monthly,https://web.archive.org/web/20260601111045/https://ghost.org/js/pricing.min.js
+2026-07,ghost,1000,Starter,18.0,monthly,https://web.archive.org/web/20260705191331/https://ghost.org/js/pricing.min.js
+2026-08,ghost,1000,Starter,18.0,monthly,https://web.archive.org/web/20260801181523/https://ghost.org/js/pricing.min.js
+2026-09,ghost,1000,Starter,18.0,monthly,https://web.archive.org/web/20260901103626/https://ghost.org/js/pricing.min.js
+2026-10,ghost,1000,Starter,18.0,monthly,https://web.archive.org/web/20261003060455/https://ghost.org/js/pricing.min.js
+2026-11,ghost,1000,Starter,18.0,monthly,https://web.archive.org/web/20261102082059/https://ghost.org/js/pricing.min.js
+2023-01,ghost,10000,Creator,124.0,monthly,https://web.archive.org/web/20230102222540/https://ghost.org/js/pricing.min.js
+2023-02,ghost,10000,Creator,124.0,monthly,https://web.archive.org/web/20230206050552/https://ghost.org/js/pricing.min.js
+2023-03,ghost,10000,Creator,124.0,monthly,https://web.archive.org/web/20230312234449/https://ghost.org/js/pricing.min.js
+2023-04,ghost,10000,Creator,124.0,monthly,https://web.archive.org/web/20230413132629/https://ghost.org/js/pricing.min.js
+2023-05,ghost,10000,Creator,124.0,monthly,https://web.archive.org/web/20230506184415/https://ghost.org/js/pricing.min.js
+2023-06,ghost,10000,Creator,124.0,monthly,https://web.archive.org/web/20230606160429/https://ghost.org/js/pricing.min.js
+2023-07,ghost,10000,Creator,124.0,monthly,https://web.archive.org/web/20230714070402/https://ghost.org/js/pricing.min.js
+2023-08,ghost,10000,Creator,124.0,monthly,https://web.archive.org/web/20230810184320/https://ghost.org/js/pricing.min.js
+2023-09,ghost,10000,Creator,124.0,monthly,https://web.archive.org/web/20230903093211/https://ghost.org/js/pricing.min.js
+2023-10,ghost,10000,Creator,124.0,monthly,https://web.archive.org/web/20231002114024/https://ghost.org/js/pricing.min.js
+2023-11,ghost,10000,Creator,124.0,monthly,https://web.archive.org/web/20231107053631/https://ghost.org/js/pricing.min.js
+2023-12,ghost,10000,Creator,124.0,monthly,https://web.archive.org/web/20231218200451/https://ghost.org/js/pricing.min.js
+2024-01,ghost,10000,Creator,124.0,monthly,https://web.archive.org/web/20240105015331/https://ghost.org/js/pricing.min.js
+2024-02,ghost,10000,Creator,124.0,monthly,https://web.archive.org/web/20240202042321/https://ghost.org/js/pricing.min.js
+2024-03,ghost,10000,Creator,124.0,monthly,https://web.archive.org/web/20240320023329/https://ghost.org/js/pricing.min.js
+2024-04,ghost,10000,Creator,124.0,monthly,https://web.archive.org/web/20240403035441/https://ghost.org/js/pricing.min.js
+2024-05,ghost,10000,Creator,124.0,monthly,https://web.archive.org/web/20240502174633/https://ghost.org/js/pricing.min.js
+2024-06,ghost,10000,Creator,124.0,monthly,https://web.archive.org/web/20240607192436/https://ghost.org/js/pricing.min.js
+2024-07,ghost,10000,Creator,124.0,monthly,https://web.archive.org/web/20240705235006/https://ghost.org/js/pricing.min.js
+2024-08,ghost,10000,Creator,124.0,monthly,https://web.archive.org/web/20240801103740/https://ghost.org/js/pricing.min.js
+2024-09,ghost,10000,Creator,124.0,monthly,https://web.archive.org/web/20240902231329/https://ghost.org/js/pricing.min.js
+2024-10,ghost,10000,Creator,124.0,monthly,https://web.archive.org/web/20241001184715/https://ghost.org/js/pricing.min.js
+2024-11,ghost,10000,Creator,124.0,monthly,https://web.archive.org/web/20241104174915/https://ghost.org/js/pricing.min.js
+2024-12,ghost,10000,Creator,124.0,monthly,https://web.archive.org/web/20241203054635/https://ghost.org/js/pricing.min.js
+2025-01,ghost,10000,Creator,124.0,monthly,https://web.archive.org/web/20250103103106/https://ghost.org/js/pricing.min.js
+2025-02,ghost,10000,Creator,124.0,monthly,https://web.archive.org/web/20250214014337/https://ghost.org/js/pricing.min.js
+2025-03,ghost,10000,Creator,124.0,monthly,https://web.archive.org/web/20250313070200/https://ghost.org/js/pricing.min.js
+2025-04,ghost,10000,Creator,124.0,monthly,https://web.archive.org/web/20250407163801/https://ghost.org/js/pricing.min.js
+2025-05,ghost,10000,Creator,124.0,monthly,https://web.archive.org/web/20250501023445/https://ghost.org/js/pricing.min.js
+2025-06,ghost,10000,Creator,124.0,monthly,https://web.archive.org/web/20250602090253/https://ghost.org/js/pricing.min.js
+2025-07,ghost,10000,Creator,124.0,monthly,https://web.archive.org/web/20250701113402/https://ghost.org/js/pricing.min.js
+2025-08,ghost,10000,Publisher,105.0,monthly,https://web.archive.org/web/20250801005141/https://ghost.org/js/pricing.min.js
+2025-09,ghost,10000,Publisher,105.0,monthly,https://web.archive.org/web/20250901002025/https://ghost.org/js/pricing.min.js
+2025-10,ghost,10000,Publisher,105.0,monthly,https://web.archive.org/web/20251004202222/https://ghost.org/js/pricing.min.js
+2025-11,ghost,10000,Publisher,105.0,monthly,https://web.archive.org/web/20251103201814/https://ghost.org/js/pricing.min.js
+2025-12,ghost,10000,Publisher,105.0,monthly,https://web.archive.org/web/20251207181001/https://ghost.org/js/pricing.min.js
+2026-01,ghost,10000,Publisher,105.0,monthly,https://web.archive.org/web/20260103203316/https://ghost.org/js/pricing.min.js
+2026-02,ghost,10000,Publisher,105.0,monthly,https://web.archive.org/web/20260208145006/https://ghost.org/js/pricing.min.js
+2026-03,ghost,10000,Publisher,105.0,monthly,https://web.archive.org/web/20260302034329/https://ghost.org/js/pricing.min.js
+2026-04,ghost,10000,Publisher,105.0,monthly,https://web.archive.org/web/20260411172921/https://ghost.org/js/pricing.min.js
+2026-05,ghost,10000,Publisher,105.0,monthly,https://web.archive.org/web/20260511110555/https://ghost.org/js/pricing.min.js
+2026-06,ghost,10000,Publisher,105.0,monthly,https://web.archive.org/web/20260601111045/https://ghost.org/js/pricing.min.js
+2026-07,ghost,10000,Publisher,105.0,monthly,https://web.archive.org/web/20260705191331/https://ghost.org/js/pricing.min.js
+2026-08,ghost,10000,Publisher,105.0,monthly,https://web.archive.org/web/20260801181523/https://ghost.org/js/pricing.min.js
+2026-09,ghost,10000,Publisher,105.0,monthly,https://web.archive.org/web/20260901103626/https://ghost.org/js/pricing.min.js
+2026-10,ghost,10000,Publisher,105.0,monthly,https://web.archive.org/web/20261003060455/https://ghost.org/js/pricing.min.js
+2026-11,ghost,10000,Publisher,105.0,monthly,https://web.archive.org/web/20261102082059/https://ghost.org/js/pricing.min.js
+2025-03,kit,1000,Creator,24.17,yearly,https://web.archive.org/web/20250303111859/https://kit.com/pricing
+2025-04,kit,1000,Creator,24.17,yearly,https://web.archive.org/web/20250407110820/https://kit.com/pricing
+2025-05,kit,1000,Creator,24.17,yearly,https://web.archive.org/web/20250505235305/https://kit.com/pricing
+2025-09,kit,1000,Creator,32.5,yearly,https://web.archive.org/web/20250908200747/https://kit.com/pricing
+2025-10,kit,1000,Creator,32.5,yearly,https://web.archive.org/web/20251001191254/https://kit.com/pricing
+2025-11,kit,1000,Creator,32.5,yearly,https://web.archive.org/web/20251113021836/https://kit.com/pricing
+2025-12,kit,1000,Creator,32.5,yearly,https://web.archive.org/web/20251209230127/https://kit.com/pricing
+2026-02,kit,1000,Creator,32.5,yearly,https://web.archive.org/web/20260207132505/https://kit.com/pricing
+2026-03,kit,1000,Creator,32.5,yearly,https://web.archive.org/web/20260315231149/https://kit.com/pricing
+2026-04,kit,1000,Creator,32.5,yearly,https://web.archive.org/web/20260407012539/https://kit.com/pricing
+2026-05,kit,1000,Creator,32.5,yearly,https://web.archive.org/web/20260517171641/https://kit.com/pricing
+2026-06,kit,1000,Creator,32.5,yearly,https://web.archive.org/web/20260612085735/https://kit.com/pricing
+2026-07,kit,1000,Creator,32.5,yearly,https://web.archive.org/web/20260711104112/https://kit.com/pricing
+2026-08,kit,1000,Creator,32.5,yearly,https://web.archive.org/web/20260803071040/https://kit.com/pricing
+2026-09,kit,1000,Creator,32.5,yearly,https://web.archive.org/web/20260903085309/https://kit.com/pricing
+2026-10,kit,1000,Creator,32.5,yearly,https://web.archive.org/web/20261001081113/https://kit.com/pricing
+2026-11,kit,1000,Creator,32.5,yearly,https://web.archive.org/web/20261102082446/https://kit.com/pricing
+2023-02,mailchimp,1000,Essentials,26.5,monthly,https://web.archive.org/web/20230227195250/https://mailchimp.com/forms/pricing/?currency=USD
+2023-03,mailchimp,1000,Essentials,26.5,monthly,https://web.archive.org/web/20230309195653/https://mailchimp.com/forms/pricing/
+2023-04,mailchimp,1000,Essentials,26.5,monthly,https://web.archive.org/web/20230410065308/https://mailchimp.com/forms/pricing/
+2023-05,mailchimp,1000,Essentials,26.5,monthly,https://web.archive.org/web/20230527024140/https://mailchimp.com/forms/pricing/
+2023-06,mailchimp,1000,Essentials,26.5,monthly,https://web.archive.org/web/20230610160416/https://mailchimp.com/forms/pricing/
+2023-07,mailchimp,1000,Essentials,26.5,monthly,https://web.archive.org/web/20230709201527/https://mailchimp.com/forms/pricing/
+2023-08,mailchimp,1000,Essentials,26.5,monthly,https://web.archive.org/web/20230829154104/https://mailchimp.com/forms/pricing/?currency=USD
+2023-09,mailchimp,1000,Essentials,26.5,monthly,https://web.archive.org/web/20230906125609/https://mailchimp.com/forms/pricing/?currency=USD
+2023-10,mailchimp,1000,Essentials,26.5,monthly,https://web.archive.org/web/20231004153919/https://mailchimp.com/forms/pricing/?currency=USD
+2023-11,mailchimp,1000,Essentials,26.5,monthly,https://web.archive.org/web/20231101172039/https://mailchimp.com/forms/pricing/?currency=USD
+2023-12,mailchimp,1000,Essentials,26.5,monthly,https://web.archive.org/web/20231209193028/https://mailchimp.com/forms/pricing/?currency=USD
+2024-01,mailchimp,1000,Essentials,26.5,monthly,https://web.archive.org/web/20240104115952/https://mailchimp.com/forms/pricing/?currency=USD
+2024-02,mailchimp,1000,Essentials,26.5,monthly,https://web.archive.org/web/20240201065526/https://mailchimp.com/forms/pricing/?currency=USD
+2024-03,mailchimp,1000,Essentials,26.5,monthly,https://web.archive.org/web/20240318164347/https://mailchimp.com/forms/pricing/?currency=USD
+2024-04,mailchimp,1000,Essentials,26.5,monthly,https://web.archive.org/web/20240413044606/https://mailchimp.com/forms/pricing/?currency=USD
+2024-05,mailchimp,1000,Essentials,26.5,monthly,https://web.archive.org/web/20240503053211/https://mailchimp.com/forms/pricing/?currency=USD
+2024-06,mailchimp,1000,Essentials,26.5,monthly,https://web.archive.org/web/20240603060830/https://mailchimp.com/forms/pricing/?currency=USD
+2024-07,mailchimp,1000,Essentials,26.5,monthly,https://web.archive.org/web/20240710035010/https://mailchimp.com/forms/pricing/?currency=USD
+2024-08,mailchimp,1000,Essentials,26.5,monthly,https://web.archive.org/web/20240812085811/https://mailchimp.com/forms/pricing/?currency=USD
+2024-11,mailchimp,1000,Essentials,26.5,monthly,https://web.archive.org/web/20241105163345/https://mailchimp.com/forms/pricing/?currency=USD
+2025-01,mailchimp,1000,Essentials,26.5,monthly,https://web.archive.org/web/20250102153603/https://mailchimp.com/forms/pricing/?currency=USD
+2025-02,mailchimp,1000,Essentials,26.5,monthly,https://web.archive.org/web/20250202143555/https://mailchimp.com/forms/pricing/?currency=USD
+2025-03,mailchimp,1000,Essentials,26.5,monthly,https://web.archive.org/web/20250315151945/https://mailchimp.com/forms/pricing/?currency=USD
+2025-06,mailchimp,1000,Essentials,26.5,monthly,https://web.archive.org/web/20250602133301/https://mailchimp.com/forms/pricing/?currency=USD
+2025-07,mailchimp,1000,Essentials,26.5,monthly,https://web.archive.org/web/20250730142935/https://mailchimp.com/forms/pricing/?currency=USD
+2025-08,mailchimp,1000,Essentials,26.5,monthly,https://web.archive.org/web/20250803021807/https://mailchimp.com/forms/pricing/?currency=USD
+2025-10,mailchimp,1000,Essentials,26.5,monthly,https://web.archive.org/web/20251003225935/https://mailchimp.com/forms/pricing/?currency=USD
+2025-11,mailchimp,1000,Essentials,26.5,monthly,https://web.archive.org/web/20251107033742/https://mailchimp.com/forms/pricing/?currency=USD
+2025-12,mailchimp,1000,Essentials,26.5,monthly,https://web.archive.org/web/20251208183137/https://mailchimp.com/forms/pricing/?currency=USD
+2026-01,mailchimp,1000,Essentials,26.5,monthly,https://web.archive.org/web/20260103065758/https://mailchimp.com/forms/pricing/?currency=USD
+2026-02,mailchimp,1000,Essentials,26.5,monthly,https://web.archive.org/web/20260204085548/https://mailchimp.com/forms/pricing/?currency=USD
+2026-03,mailchimp,1000,Essentials,26.5,monthly,https://web.archive.org/web/20260324214823/https://mailchimp.com/forms/pricing/?currency=USD
+2026-04,mailchimp,1000,Essentials,26.5,monthly,https://web.archive.org/web/20260427133954/https://mailchimp.com/forms/pricing/?currency=USD
+2026-05,mailchimp,1000,Essentials,26.5,monthly,https://web.archive.org/web/20260521114259/https://mailchimp.com/forms/pricing/?currency=USD
+2026-06,mailchimp,1000,Essentials,26.5,monthly,https://web.archive.org/web/20260622065135/https://mailchimp.com/forms/pricing/?currency=USD
+2026-07,mailchimp,1000,Essentials,26.5,monthly,https://web.archive.org/web/20260722183623/https://mailchimp.com/forms/pricing/?currency=USD
+2026-08,mailchimp,1000,Essentials,26.5,monthly,https://web.archive.org/web/20260818013036/https://mailchimp.com/forms/pricing/?currency=USD
+2026-09,mailchimp,1000,Essentials,26.5,monthly,https://web.archive.org/web/20260907105503/https://mailchimp.com/forms/pricing/?currency=USD
+2026-10,mailchimp,1000,Essentials,29.0,monthly,https://web.archive.org/web/20261022131128/https://mailchimp.com/forms/pricing/?currency=USD
+2026-11,mailchimp,1000,Essentials,26.5,monthly,https://web.archive.org/web/20261102043035/https://mailchimp.com/forms/pricing/?currency=USD
+2023-02,mailchimp,10000,Essentials,100.0,monthly,https://web.archive.org/web/20230227195250/https://mailchimp.com/forms/pricing/?currency=USD
+2023-03,mailchimp,10000,Essentials,100.0,monthly,https://web.archive.org/web/20230309195653/https://mailchimp.com/forms/pricing/
+2023-04,mailchimp,10000,Essentials,100.0,monthly,https://web.archive.org/web/20230410065308/https://mailchimp.com/forms/pricing/
+2023-05,mailchimp,10000,Essentials,100.0,monthly,https://web.archive.org/web/20230527024140/https://mailchimp.com/forms/pricing/
+2023-06,mailchimp,10000,Essentials,100.0,monthly,https://web.archive.org/web/20230610160416/https://mailchimp.com/forms/pricing/
+2023-07,mailchimp,10000,Essentials,100.0,monthly,https://web.archive.org/web/20230709201527/https://mailchimp.com/forms/pricing/
+2023-08,mailchimp,10000,Essentials,100.0,monthly,https://web.archive.org/web/20230829154104/https://mailchimp.com/forms/pricing/?currency=USD
+2023-09,mailchimp,10000,Essentials,100.0,monthly,https://web.archive.org/web/20230906125609/https://mailchimp.com/forms/pricing/?currency=USD
+2023-10,mailchimp,10000,Essentials,100.0,monthly,https://web.archive.org/web/20231004153919/https://mailchimp.com/forms/pricing/?currency=USD
+2023-11,mailchimp,10000,Essentials,110.0,monthly,https://web.archive.org/web/20231101172039/https://mailchimp.com/forms/pricing/?currency=USD
+2023-12,mailchimp,10000,Essentials,110.0,monthly,https://web.archive.org/web/20231209193028/https://mailchimp.com/forms/pricing/?currency=USD
+2024-01,mailchimp,10000,Essentials,110.0,monthly,https://web.archive.org/web/20240104115952/https://mailchimp.com/forms/pricing/?currency=USD
+2024-02,mailchimp,10000,Essentials,110.0,monthly,https://web.archive.org/web/20240201065526/https://mailchimp.com/forms/pricing/?currency=USD
+2024-03,mailchimp,10000,Essentials,110.0,monthly,https://web.archive.org/web/20240318164347/https://mailchimp.com/forms/pricing/?currency=USD
+2024-04,mailchimp,10000,Essentials,110.0,monthly,https://web.archive.org/web/20240413044606/https://mailchimp.com/forms/pricing/?currency=USD
+2024-05,mailchimp,10000,Essentials,110.0,monthly,https://web.archive.org/web/20240503053211/https://mailchimp.com/forms/pricing/?currency=USD
+2024-06,mailchimp,10000,Essentials,110.0,monthly,https://web.archive.org/web/20240603060830/https://mailchimp.com/forms/pricing/?currency=USD
+2024-07,mailchimp,10000,Essentials,110.0,monthly,https://web.archive.org/web/20240710035010/https://mailchimp.com/forms/pricing/?currency=USD
+2024-08,mailchimp,10000,Essentials,110.0,monthly,https://web.archive.org/web/20240812085811/https://mailchimp.com/forms/pricing/?currency=USD
+2024-11,mailchimp,10000,Essentials,110.0,monthly,https://web.archive.org/web/20241105163345/https://mailchimp.com/forms/pricing/?currency=USD
+2025-01,mailchimp,10000,Essentials,110.0,monthly,https://web.archive.org/web/20250102153603/https://mailchimp.com/forms/pricing/?currency=USD
+2025-02,mailchimp,10000,Essentials,110.0,monthly,https://web.archive.org/web/20250202143555/https://mailchimp.com/forms/pricing/?currency=USD
+2025-03,mailchimp,10000,Essentials,110.0,monthly,https://web.archive.org/web/20250315151945/https://mailchimp.com/forms/pricing/?currency=USD
+2025-06,mailchimp,10000,Essentials,110.0,monthly,https://web.archive.org/web/20250602133301/https://mailchimp.com/forms/pricing/?currency=USD
+2025-07,mailchimp,10000,Essentials,110.0,monthly,https://web.archive.org/web/20250730142935/https://mailchimp.com/forms/pricing/?currency=USD
+2025-08,mailchimp,10000,Essentials,110.0,monthly,https://web.archive.org/web/20250803021807/https://mailchimp.com/forms/pricing/?currency=USD
+2025-10,mailchimp,10000,Essentials,110.0,monthly,https://web.archive.org/web/20251003225935/https://mailchimp.com/forms/pricing/?currency=USD
+2025-11,mailchimp,10000,Essentials,110.0,monthly,https://web.archive.org/web/20251107033742/https://mailchimp.com/forms/pricing/?currency=USD
+2025-12,mailchimp,10000,Essentials,110.0,monthly,https://web.archive.org/web/20251208183137/https://mailchimp.com/forms/pricing/?currency=USD
+2026-01,mailchimp,10000,Essentials,110.0,monthly,https://web.archive.org/web/20260103065758/https://mailchimp.com/forms/pricing/?currency=USD
+2026-02,mailchimp,10000,Essentials,110.0,monthly,https://web.archive.org/web/20260204085548/https://mailchimp.com/forms/pricing/?currency=USD
+2026-03,mailchimp,10000,Essentials,110.0,monthly,https://web.archive.org/web/20260324214823/https://mailchimp.com/forms/pricing/?currency=USD
+2026-04,mailchimp,10000,Essentials,110.0,monthly,https://web.archive.org/web/20260427133954/https://mailchimp.com/forms/pricing/?currency=USD
+2026-05,mailchimp,10000,Essentials,110.0,monthly,https://web.archive.org/web/20260521114259/https://mailchimp.com/forms/pricing/?currency=USD
+2026-06,mailchimp,10000,Essentials,110.0,monthly,https://web.archive.org/web/20260622065135/https://mailchimp.com/forms/pricing/?currency=USD
+2026-07,mailchimp,10000,Essentials,110.0,monthly,https://web.archive.org/web/20260722183623/https://mailchimp.com/forms/pricing/?currency=USD
+2026-08,mailchimp,10000,Essentials,110.0,monthly,https://web.archive.org/web/20260818013036/https://mailchimp.com/forms/pricing/?currency=USD
+2026-09,mailchimp,10000,Essentials,110.0,monthly,https://web.archive.org/web/20260907105503/https://mailchimp.com/forms/pricing/?currency=USD
+2026-10,mailchimp,10000,Essentials,110.0,monthly,https://web.archive.org/web/20261022131128/https://mailchimp.com/forms/pricing/?currency=USD
+2026-11,mailchimp,10000,Essentials,110.0,monthly,https://web.archive.org/web/20261102043035/https://mailchimp.com/forms/pricing/?currency=USD
+2023-03,mailerlite,1000,Growing Business,10.0,monthly,https://web.archive.org/web/20230308192815/https://www.mailerlite.com/pricing
+2023-04,mailerlite,1000,Growing Business,10.0,monthly,https://web.archive.org/web/20230413120528/https://www.mailerlite.com/pricing
+2023-05,mailerlite,1000,Growing Business,10.0,monthly,https://web.archive.org/web/20230518164617/https://www.mailerlite.com/pricing
+2023-06,mailerlite,1000,Growing Business,10.0,monthly,https://web.archive.org/web/20230602082356/https://www.mailerlite.com/pricing
+2023-07,mailerlite,1000,Growing Business,15.0,monthly,https://web.archive.org/web/20230722225930/https://www.mailerlite.com/pricing
+2023-08,mailerlite,1000,Growing Business,15.0,monthly,https://web.archive.org/web/20230805140009/https://www.mailerlite.com/pricing
+2023-09,mailerlite,1000,Growing Business,15.0,monthly,https://web.archive.org/web/20230926151636/https://www.mailerlite.com/pricing
+2023-10,mailerlite,1000,Growing Business,15.0,monthly,https://web.archive.org/web/20231003034155/https://www.mailerlite.com/pricing
+2023-11,mailerlite,1000,Growing Business,15.0,monthly,https://web.archive.org/web/20231116135501/https://www.mailerlite.com/pricing
+2023-12,mailerlite,1000,Growing Business,15.0,monthly,https://web.archive.org/web/20231201230249/https://www.mailerlite.com/pricing
+2024-01,mailerlite,1000,Growing Business,15.0,monthly,https://web.archive.org/web/20240110193301/https://www.mailerlite.com/pricing
+2024-02,mailerlite,1000,Growing Business,15.0,monthly,https://web.archive.org/web/20240226220147/https://www.mailerlite.com/pricing
+2024-03,mailerlite,1000,Growing Business,15.0,monthly,https://web.archive.org/web/20240302094812/https://www.mailerlite.com/pricing
+2024-04,mailerlite,1000,Growing Business,15.0,monthly,https://web.archive.org/web/20240401045839/https://www.mailerlite.com/pricing
+2024-05,mailerlite,1000,Growing Business,15.0,monthly,https://web.archive.org/web/20240513203020/https://www.mailerlite.com/pricing
+2024-06,mailerlite,1000,Growing Business,15.0,monthly,https://web.archive.org/web/20240616212403/https://www.mailerlite.com/pricing
+2024-07,mailerlite,1000,Growing Business,15.0,monthly,https://web.archive.org/web/20240704045345/https://www.mailerlite.com/pricing
+2024-08,mailerlite,1000,Growing Business,15.0,monthly,https://web.archive.org/web/20240815114200/https://www.mailerlite.com/pricing
+2024-09,mailerlite,1000,Growing Business,15.0,monthly,https://web.archive.org/web/20240910233127/https://www.mailerlite.com/pricing
+2024-10,mailerlite,1000,Growing Business,15.0,monthly,https://web.archive.org/web/20241004204841/https://www.mailerlite.com/pricing
+2024-11,mailerlite,1000,Growing Business,15.0,monthly,https://web.archive.org/web/20241108085503/https://www.mailerlite.com/pricing
+2024-12,mailerlite,1000,Growing Business,15.0,monthly,https://web.archive.org/web/20241203203502/https://www.mailerlite.com/pricing
+2025-01,mailerlite,1000,Growing Business,15.0,monthly,https://web.archive.org/web/20250105131509/https://www.mailerlite.com/pricing
+2025-02,mailerlite,1000,Growing Business,15.0,monthly,https://web.archive.org/web/20250207081156/https://www.mailerlite.com/pricing
+2025-03,mailerlite,1000,Growing Business,15.0,monthly,https://web.archive.org/web/20250305181353/https://www.mailerlite.com/pricing
+2025-04,mailerlite,1000,Growing Business,15.0,monthly,https://web.archive.org/web/20250402105601/https://www.mailerlite.com/pricing
+2025-05,mailerlite,1000,Growing Business,15.0,monthly,https://web.archive.org/web/20250503011205/https://www.mailerlite.com/pricing
+2025-06,mailerlite,1000,Growing Business,15.0,monthly,https://web.archive.org/web/20250618233724/https://www.mailerlite.com/pricing
+2025-07,mailerlite,1000,Growing Business,15.0,monthly,https://web.archive.org/web/20250702095616/https://www.mailerlite.com/pricing
+2025-08,mailerlite,1000,Growing Business,15.0,monthly,https://web.archive.org/web/20250801102617/https://www.mailerlite.com/pricing
+2025-09,mailerlite,1000,Growing Business,15.0,monthly,https://web.archive.org/web/20250917110856/https://www.mailerlite.com/pricing
+2025-10,mailerlite,1000,Growing Business,15.0,monthly,https://web.archive.org/web/20251008150109/https://www.mailerlite.com/pricing
+2025-11,mailerlite,1000,Growing Business,15.0,monthly,https://web.archive.org/web/20251102164540/https://www.mailerlite.com/pricing
+2025-12,mailerlite,1000,Growing Business,15.0,monthly,https://web.archive.org/web/20251206141413/https://www.mailerlite.com/pricing
+2026-01,mailerlite,1000,Growing Business,15.0,monthly,https://web.archive.org/web/20260106165906/https://www.mailerlite.com/pricing
+2026-02,mailerlite,1000,Growing Business,15.0,monthly,https://web.archive.org/web/20260207033317/https://www.mailerlite.com/pricing
+2026-03,mailerlite,1000,Growing Business,15.0,monthly,https://web.archive.org/web/20260307084722/https://www.mailerlite.com/pricing
+2026-04,mailerlite,1000,Growing Business,15.0,monthly,https://web.archive.org/web/20260420025719/https://www.mailerlite.com/pricing
+2026-05,mailerlite,1000,Growing Business,15.0,monthly,https://web.archive.org/web/20260507185016/https://www.mailerlite.com/pricing
+2026-06,mailerlite,1000,Growing Business,15.0,monthly,https://web.archive.org/web/20260603160921/https://www.mailerlite.com/pricing
+2026-07,mailerlite,1000,Comfort,19.0,monthly,https://web.archive.org/web/20260703161907/https://www.mailerlite.com/pricing
+2026-08,mailerlite,1000,Comfort,19.0,monthly,https://web.archive.org/web/20260804044242/https://www.mailerlite.com/pricing
+2026-09,mailerlite,1000,Comfort,19.0,monthly,https://web.archive.org/web/20260901103702/https://www.mailerlite.com/pricing
+2026-10,mailerlite,1000,Comfort,19.0,monthly,https://web.archive.org/web/20261002051213/https://www.mailerlite.com/pricing
+2026-11,mailerlite,1000,Comfort,19.0,monthly,https://web.archive.org/web/20261102202320/https://www.mailerlite.com/pricing
+2023-03,mailerlite,10000,Growing Business,54.0,monthly,https://web.archive.org/web/20230308192815/https://www.mailerlite.com/pricing
+2023-04,mailerlite,10000,Growing Business,54.0,monthly,https://web.archive.org/web/20230413120528/https://www.mailerlite.com/pricing
+2023-05,mailerlite,10000,Growing Business,54.0,monthly,https://web.archive.org/web/20230518164617/https://www.mailerlite.com/pricing
+2023-06,mailerlite,10000,Growing Business,54.0,monthly,https://web.archive.org/web/20230602082356/https://www.mailerlite.com/pricing
+2023-07,mailerlite,10000,Growing Business,73.0,monthly,https://web.archive.org/web/20230722225930/https://www.mailerlite.com/pricing
+2023-08,mailerlite,10000,Growing Business,73.0,monthly,https://web.archive.org/web/20230805140009/https://www.mailerlite.com/pricing
+2023-09,mailerlite,10000,Growing Business,73.0,monthly,https://web.archive.org/web/20230926151636/https://www.mailerlite.com/pricing
+2023-10,mailerlite,10000,Growing Business,73.0,monthly,https://web.archive.org/web/20231003034155/https://www.mailerlite.com/pricing
+2023-11,mailerlite,10000,Growing Business,73.0,monthly,https://web.archive.org/web/20231116135501/https://www.mailerlite.com/pricing
+2023-12,mailerlite,10000,Growing Business,73.0,monthly,https://web.archive.org/web/20231201230249/https://www.mailerlite.com/pricing
+2024-01,mailerlite,10000,Growing Business,73.0,monthly,https://web.archive.org/web/20240110193301/https://www.mailerlite.com/pricing
+2024-02,mailerlite,10000,Growing Business,73.0,monthly,https://web.archive.org/web/20240226220147/https://www.mailerlite.com/pricing
+2024-03,mailerlite,10000,Growing Business,73.0,monthly,https://web.archive.org/web/20240302094812/https://www.mailerlite.com/pricing
+2024-04,mailerlite,10000,Growing Business,73.0,monthly,https://web.archive.org/web/20240401045839/https://www.mailerlite.com/pricing
+2024-05,mailerlite,10000,Growing Business,73.0,monthly,https://web.archive.org/web/20240513203020/https://www.mailerlite.com/pricing
+2024-06,mailerlite,10000,Growing Business,73.0,monthly,https://web.archive.org/web/20240616212403/https://www.mailerlite.com/pricing
+2024-07,mailerlite,10000,Growing Business,73.0,monthly,https://web.archive.org/web/20240704045345/https://www.mailerlite.com/pricing
+2024-08,mailerlite,10000,Growing Business,73.0,monthly,https://web.archive.org/web/20240815114200/https://www.mailerlite.com/pricing
+2024-09,mailerlite,10000,Growing Business,73.0,monthly,https://web.archive.org/web/20240910233127/https://www.mailerlite.com/pricing
+2024-10,mailerlite,10000,Growing Business,73.0,monthly,https://web.archive.org/web/20241004204841/https://www.mailerlite.com/pricing
+2024-11,mailerlite,10000,Growing Business,73.0,monthly,https://web.archive.org/web/20241108085503/https://www.mailerlite.com/pricing
+2024-12,mailerlite,10000,Growing Business,73.0,monthly,https://web.archive.org/web/20241203203502/https://www.mailerlite.com/pricing
+2025-01,mailerlite,10000,Growing Business,73.0,monthly,https://web.archive.org/web/20250105131509/https://www.mailerlite.com/pricing
+2025-02,mailerlite,10000,Growing Business,73.0,monthly,https://web.archive.org/web/20250207081156/https://www.mailerlite.com/pricing
+2025-03,mailerlite,10000,Growing Business,73.0,monthly,https://web.archive.org/web/20250305181353/https://www.mailerlite.com/pricing
+2025-04,mailerlite,10000,Growing Business,73.0,monthly,https://web.archive.org/web/20250402105601/https://www.mailerlite.com/pricing
+2025-05,mailerlite,10000,Growing Business,73.0,monthly,https://web.archive.org/web/20250503011205/https://www.mailerlite.com/pricing
+2025-06,mailerlite,10000,Growing Business,73.0,monthly,https://web.archive.org/web/20250618233724/https://www.mailerlite.com/pricing
+2025-07,mailerlite,10000,Growing Business,73.0,monthly,https://web.archive.org/web/20250702095616/https://www.mailerlite.com/pricing
+2025-08,mailerlite,10000,Growing Business,73.0,monthly,https://web.archive.org/web/20250801102617/https://www.mailerlite.com/pricing
+2025-09,mailerlite,10000,Growing Business,73.0,monthly,https://web.archive.org/web/20250917110856/https://www.mailerlite.com/pricing
+2025-10,mailerlite,10000,Growing Business,73.0,monthly,https://web.archive.org/web/20251008150109/https://www.mailerlite.com/pricing
+2025-11,mailerlite,10000,Growing Business,73.0,monthly,https://web.archive.org/web/20251102164540/https://www.mailerlite.com/pricing
+2025-12,mailerlite,10000,Growing Business,73.0,monthly,https://web.archive.org/web/20251206141413/https://www.mailerlite.com/pricing
+2026-01,mailerlite,10000,Growing Business,73.0,monthly,https://web.archive.org/web/20260106165906/https://www.mailerlite.com/pricing
+2026-02,mailerlite,10000,Growing Business,73.0,monthly,https://web.archive.org/web/20260207033317/https://www.mailerlite.com/pricing
+2026-03,mailerlite,10000,Growing Business,73.0,monthly,https://web.archive.org/web/20260307084722/https://www.mailerlite.com/pricing
+2026-04,mailerlite,10000,Growing Business,73.0,monthly,https://web.archive.org/web/20260420025719/https://www.mailerlite.com/pricing
+2026-05,mailerlite,10000,Growing Business,73.0,monthly,https://web.archive.org/web/20260507185016/https://www.mailerlite.com/pricing
+2026-06,mailerlite,10000,Growing Business,73.0,monthly,https://web.archive.org/web/20260603160921/https://www.mailerlite.com/pricing
+2026-07,mailerlite,10000,Comfort,89.0,monthly,https://web.archive.org/web/20260703161907/https://www.mailerlite.com/pricing
+2026-08,mailerlite,10000,Comfort,89.0,monthly,https://web.archive.org/web/20260804044242/https://www.mailerlite.com/pricing
+2026-09,mailerlite,10000,Comfort,89.0,monthly,https://web.archive.org/web/20260901103702/https://www.mailerlite.com/pricing
+2026-10,mailerlite,10000,Comfort,89.0,monthly,https://web.archive.org/web/20261002051213/https://www.mailerlite.com/pricing
+2026-11,mailerlite,10000,Comfort,89.0,monthly,https://web.archive.org/web/20261102202320/https://www.mailerlite.com/pricing
+2023-02,moosend,1000,Pro,16.0,monthly,https://web.archive.org/web/20230219051955/https://moosend.com/pricing/
+2023-03,moosend,1000,Pro,16.0,monthly,https://web.archive.org/web/20230306055127/https://moosend.com/pricing/
+2023-04,moosend,1000,Pro,16.0,monthly,https://web.archive.org/web/20230401082147/https://moosend.com/pricing/
+2023-06,moosend,1000,Pro,16.0,monthly,https://web.archive.org/web/20230601231720/https://moosend.com/pricing/
+2023-07,moosend,1000,Pro,16.0,monthly,https://web.archive.org/web/20230728174730/https://moosend.com/pricing/
+2023-10,moosend,1000,Pro,16.0,monthly,https://web.archive.org/web/20231003045901/https://moosend.com/pricing/
+2023-11,moosend,1000,Pro,16.0,monthly,https://web.archive.org/web/20231102013041/https://moosend.com/pricing/
+2023-12,moosend,1000,Pro,16.0,monthly,https://web.archive.org/web/20231207011637/https://moosend.com/pricing/
+2024-01,moosend,1000,Pro,16.0,monthly,https://web.archive.org/web/20240111075652/https://moosend.com/pricing/
+2024-04,moosend,1000,Pro,16.0,monthly,https://web.archive.org/web/20240419035558/https://moosend.com/pricing/
+2024-08,moosend,1000,Pro,16.0,monthly,https://web.archive.org/web/20240804045609/https://moosend.com/pricing/
+2024-09,moosend,1000,Pro,16.0,monthly,https://web.archive.org/web/20240907085858/https://moosend.com/pricing/
+2024-10,moosend,1000,Pro,16.0,monthly,https://web.archive.org/web/20241001043359/https://moosend.com/pricing/
+2025-01,moosend,1000,Pro,16.0,monthly,https://web.archive.org/web/20250117144619/https://moosend.com/pricing/
+2025-05,moosend,1000,Pro,16.0,monthly,https://web.archive.org/web/20250503011238/https://moosend.com/pricing/
+2025-06,moosend,1000,Pro,16.0,monthly,https://web.archive.org/web/20250612054248/https://moosend.com/pricing/
+2025-09,moosend,1000,Pro,16.0,monthly,https://web.archive.org/web/20250906105539/https://moosend.com/pricing/
+2025-10,moosend,1000,Pro,16.0,monthly,https://web.archive.org/web/20251022223538/https://moosend.com/pricing/
+2025-11,moosend,1000,Pro,16.0,monthly,https://web.archive.org/web/20251112010030/https://moosend.com/pricing/
+2026-01,moosend,1000,Pro,16.0,monthly,https://web.archive.org/web/20260128165303/https://moosend.com/pricing/
+2026-02,moosend,1000,Pro,16.0,monthly,https://web.archive.org/web/20260210005511/https://moosend.com/pricing/
+2026-03,moosend,1000,Pro,16.0,monthly,https://web.archive.org/web/20260307004218/https://moosend.com/pricing/
+2026-05,moosend,1000,Pro,16.0,monthly,https://web.archive.org/web/20260522201234/https://moosend.com/pricing/
+2026-08,moosend,1000,Pro,16.0,monthly,https://web.archive.org/web/20260803072156/https://moosend.com/pricing/
+2026-09,moosend,1000,Pro,16.0,monthly,https://web.archive.org/web/20260903093001/https://moosend.com/pricing/
+2026-10,moosend,1000,Pro,16.0,monthly,https://web.archive.org/web/20261005161439/https://moosend.com/pricing/
+2026-11,moosend,1000,Pro,16.0,monthly,https://web.archive.org/web/20261108083411/https://moosend.com/pricing/
+2023-02,moosend,10000,Pro,88.0,monthly,https://web.archive.org/web/20230219051955/https://moosend.com/pricing/
+2023-03,moosend,10000,Pro,88.0,monthly,https://web.archive.org/web/20230306055127/https://moosend.com/pricing/
+2023-04,moosend,10000,Pro,88.0,monthly,https://web.archive.org/web/20230401082147/https://moosend.com/pricing/
+2023-06,moosend,10000,Pro,88.0,monthly,https://web.archive.org/web/20230601231720/https://moosend.com/pricing/
+2023-07,moosend,10000,Pro,88.0,monthly,https://web.archive.org/web/20230728174730/https://moosend.com/pricing/
+2023-10,moosend,10000,Pro,88.0,monthly,https://web.archive.org/web/20231003045901/https://moosend.com/pricing/
+2023-11,moosend,10000,Pro,88.0,monthly,https://web.archive.org/web/20231102013041/https://moosend.com/pricing/
+2023-12,moosend,10000,Pro,88.0,monthly,https://web.archive.org/web/20231207011637/https://moosend.com/pricing/
+2024-01,moosend,10000,Pro,88.0,monthly,https://web.archive.org/web/20240111075652/https://moosend.com/pricing/
+2024-04,moosend,10000,Pro,88.0,monthly,https://web.archive.org/web/20240419035558/https://moosend.com/pricing/
+2024-08,moosend,10000,Pro,88.0,monthly,https://web.archive.org/web/20240804045609/https://moosend.com/pricing/
+2024-09,moosend,10000,Pro,88.0,monthly,https://web.archive.org/web/20240907085858/https://moosend.com/pricing/
+2024-10,moosend,10000,Pro,88.0,monthly,https://web.archive.org/web/20241001043359/https://moosend.com/pricing/
+2025-01,moosend,10000,Pro,88.0,monthly,https://web.archive.org/web/20250117144619/https://moosend.com/pricing/
+2025-05,moosend,10000,Pro,88.0,monthly,https://web.archive.org/web/20250503011238/https://moosend.com/pricing/
+2025-06,moosend,10000,Pro,88.0,monthly,https://web.archive.org/web/20250612054248/https://moosend.com/pricing/
+2025-09,moosend,10000,Pro,88.0,monthly,https://web.archive.org/web/20250906105539/https://moosend.com/pricing/
+2025-10,moosend,10000,Pro,88.0,monthly,https://web.archive.org/web/20251022223538/https://moosend.com/pricing/
+2025-11,moosend,10000,Pro,88.0,monthly,https://web.archive.org/web/20251112010030/https://moosend.com/pricing/
+2026-01,moosend,10000,Pro,88.0,monthly,https://web.archive.org/web/20260128165303/https://moosend.com/pricing/
+2026-02,moosend,10000,Pro,88.0,monthly,https://web.archive.org/web/20260210005511/https://moosend.com/pricing/
+2026-03,moosend,10000,Pro,88.0,monthly,https://web.archive.org/web/20260307004218/https://moosend.com/pricing/
+2026-05,moosend,10000,Pro,88.0,monthly,https://web.archive.org/web/20260522201234/https://moosend.com/pricing/
+2026-08,moosend,10000,Pro,88.0,monthly,https://web.archive.org/web/20260803072156/https://moosend.com/pricing/
+2026-09,moosend,10000,Pro,88.0,monthly,https://web.archive.org/web/20260903093001/https://moosend.com/pricing/
+2026-10,moosend,10000,Pro,88.0,monthly,https://web.archive.org/web/20261005161439/https://moosend.com/pricing/
+2026-11,moosend,10000,Pro,88.0,monthly,https://web.archive.org/web/20261108083411/https://moosend.com/pricing/
+2023-01,omnisend,1000,Standard,20.0,monthly,https://web.archive.org/web/20230121144849/https://www.omnisend.com/pricing/
+2023-02,omnisend,1000,Standard,20.0,monthly,https://web.archive.org/web/20230209000454/https://www.omnisend.com/pricing/
+2023-03,omnisend,1000,Standard,20.0,monthly,https://web.archive.org/web/20230321120906/https://www.omnisend.com/pricing/
+2023-04,omnisend,1000,Standard,20.0,monthly,https://web.archive.org/web/20230419003319/https://www.omnisend.com/pricing/
+2023-05,omnisend,1000,Standard,20.0,monthly,https://web.archive.org/web/20230510154749/https://www.omnisend.com/pricing/
+2023-06,omnisend,1000,Standard,20.0,monthly,https://web.archive.org/web/20230607073510/https://www.omnisend.com/pricing/
+2023-07,omnisend,1000,Standard,20.0,monthly,https://web.archive.org/web/20230705055001/https://www.omnisend.com/pricing/
+2024-01,omnisend,1000,Standard,20.0,monthly,https://web.archive.org/web/20240104145316/https://www.omnisend.com/pricing/
+2024-02,omnisend,1000,Standard,20.0,monthly,https://web.archive.org/web/20240213070537/https://www.omnisend.com/pricing/
+2024-04,omnisend,1000,Standard,20.0,monthly,https://web.archive.org/web/20240404064410/https://www.omnisend.com/pricing/
+2024-05,omnisend,1000,Standard,20.0,monthly,https://web.archive.org/web/20240507050531/https://www.omnisend.com/pricing/
+2024-06,omnisend,1000,Standard,20.0,monthly,https://web.archive.org/web/20240605151229/https://www.omnisend.com/pricing/
+2024-09,omnisend,1000,Standard,20.0,monthly,https://web.archive.org/web/20240904110759/https://www.omnisend.com/pricing/
+2024-10,omnisend,1000,Standard,20.0,monthly,https://web.archive.org/web/20241004180914/https://www.omnisend.com/pricing/
+2025-01,omnisend,1000,Standard,20.0,monthly,https://web.archive.org/web/20250115072803/https://www.omnisend.com/pricing/
+2025-02,omnisend,1000,Standard,20.0,monthly,https://web.archive.org/web/20250214213149/https://www.omnisend.com/pricing/
+2025-05,omnisend,1000,Standard,20.0,monthly,https://web.archive.org/web/20250506011700/https://www.omnisend.com/pricing/
+2025-06,omnisend,1000,Standard,20.0,monthly,https://web.archive.org/web/20250602144022/https://www.omnisend.com/pricing/
+2025-08,omnisend,1000,Standard,20.0,monthly,https://web.archive.org/web/20250801075407/https://www.omnisend.com/pricing/
+2025-09,omnisend,1000,Standard,20.0,monthly,https://web.archive.org/web/20250906111352/https://www.omnisend.com/pricing/
+2025-10,omnisend,1000,Standard,20.0,monthly,https://web.archive.org/web/20251009145301/https://www.omnisend.com/pricing/
+2025-11,omnisend,1000,Standard,20.0,monthly,https://web.archive.org/web/20251106041122/https://www.omnisend.com/pricing/
+2025-12,omnisend,1000,Standard,20.0,monthly,https://web.archive.org/web/20251201134831/https://www.omnisend.com/pricing/
+2026-01,omnisend,1000,Standard,20.0,monthly,https://web.archive.org/web/20260103194307/https://www.omnisend.com/pricing/
+2026-02,omnisend,1000,Standard,20.0,monthly,https://web.archive.org/web/20260207054335/https://www.omnisend.com/pricing/
+2026-03,omnisend,1000,Standard,20.0,monthly,https://web.archive.org/web/20260302031656/https://www.omnisend.com/pricing/
+2026-04,omnisend,1000,Standard,20.0,monthly,https://web.archive.org/web/20260426105919/https://www.omnisend.com/pricing/
+2026-05,omnisend,1000,Standard,20.0,monthly,https://web.archive.org/web/20260505121050/https://www.omnisend.com/pricing/
+2026-06,omnisend,1000,Standard,20.0,monthly,https://web.archive.org/web/20260608021739/https://www.omnisend.com/pricing/
+2026-07,omnisend,1000,Standard,20.0,monthly,https://web.archive.org/web/20260708214531/https://www.omnisend.com/pricing/
+2026-08,omnisend,1000,Standard,20.0,monthly,https://web.archive.org/web/20260814012123/https://www.omnisend.com/pricing/
+2026-09,omnisend,1000,Standard,20.0,monthly,https://web.archive.org/web/20260907105638/https://www.omnisend.com/pricing/
+2026-10,omnisend,1000,Standard,20.0,monthly,https://web.archive.org/web/20261002164238/https://www.omnisend.com/pricing/
+2026-11,omnisend,1000,Standard,20.0,monthly,https://web.archive.org/web/20261102082251/https://www.omnisend.com/pricing/
+2023-01,omnisend,10000,Standard,115.0,monthly,https://web.archive.org/web/20230121144849/https://www.omnisend.com/pricing/
+2023-02,omnisend,10000,Standard,115.0,monthly,https://web.archive.org/web/20230209000454/https://www.omnisend.com/pricing/
+2023-03,omnisend,10000,Standard,115.0,monthly,https://web.archive.org/web/20230321120906/https://www.omnisend.com/pricing/
+2023-04,omnisend,10000,Standard,115.0,monthly,https://web.archive.org/web/20230419003319/https://www.omnisend.com/pricing/
+2023-05,omnisend,10000,Standard,115.0,monthly,https://web.archive.org/web/20230510154749/https://www.omnisend.com/pricing/
+2023-06,omnisend,10000,Standard,115.0,monthly,https://web.archive.org/web/20230607073510/https://www.omnisend.com/pricing/
+2023-07,omnisend,10000,Standard,115.0,monthly,https://web.archive.org/web/20230705055001/https://www.omnisend.com/pricing/
+2024-01,omnisend,10000,Standard,132.0,monthly,https://web.archive.org/web/20240104145316/https://www.omnisend.com/pricing/
+2024-02,omnisend,10000,Standard,132.0,monthly,https://web.archive.org/web/20240213070537/https://www.omnisend.com/pricing/
+2024-04,omnisend,10000,Standard,132.0,monthly,https://web.archive.org/web/20240404064410/https://www.omnisend.com/pricing/
+2024-05,omnisend,10000,Standard,132.0,monthly,https://web.archive.org/web/20240507050531/https://www.omnisend.com/pricing/
+2024-06,omnisend,10000,Standard,132.0,monthly,https://web.archive.org/web/20240605151229/https://www.omnisend.com/pricing/
+2024-09,omnisend,10000,Standard,132.0,monthly,https://web.archive.org/web/20240904110759/https://www.omnisend.com/pricing/
+2024-10,omnisend,10000,Standard,132.0,monthly,https://web.archive.org/web/20241004180914/https://www.omnisend.com/pricing/
+2025-01,omnisend,10000,Standard,132.0,monthly,https://web.archive.org/web/20250115072803/https://www.omnisend.com/pricing/
+2025-02,omnisend,10000,Standard,132.0,monthly,https://web.archive.org/web/20250214213149/https://www.omnisend.com/pricing/
+2025-05,omnisend,10000,Standard,132.0,monthly,https://web.archive.org/web/20250506011700/https://www.omnisend.com/pricing/
+2025-06,omnisend,10000,Standard,132.0,monthly,https://web.archive.org/web/20250602144022/https://www.omnisend.com/pricing/
+2025-08,omnisend,10000,Standard,132.0,monthly,https://web.archive.org/web/20250801075407/https://www.omnisend.com/pricing/
+2025-09,omnisend,10000,Standard,132.0,monthly,https://web.archive.org/web/20250906111352/https://www.omnisend.com/pricing/
+2025-10,omnisend,10000,Standard,132.0,monthly,https://web.archive.org/web/20251009145301/https://www.omnisend.com/pricing/
+2025-11,omnisend,10000,Standard,132.0,monthly,https://web.archive.org/web/20251106041122/https://www.omnisend.com/pricing/
+2025-12,omnisend,10000,Standard,132.0,monthly,https://web.archive.org/web/20251201134831/https://www.omnisend.com/pricing/
+2026-01,omnisend,10000,Standard,132.0,monthly,https://web.archive.org/web/20260103194307/https://www.omnisend.com/pricing/
+2026-02,omnisend,10000,Standard,132.0,monthly,https://web.archive.org/web/20260207054335/https://www.omnisend.com/pricing/
+2026-03,omnisend,10000,Standard,132.0,monthly,https://web.archive.org/web/20260302031656/https://www.omnisend.com/pricing/
+2026-04,omnisend,10000,Standard,132.0,monthly,https://web.archive.org/web/20260426105919/https://www.omnisend.com/pricing/
+2026-05,omnisend,10000,Standard,132.0,monthly,https://web.archive.org/web/20260505121050/https://www.omnisend.com/pricing/
+2026-06,omnisend,10000,Standard,132.0,monthly,https://web.archive.org/web/20260608021739/https://www.omnisend.com/pricing/
+2026-07,omnisend,10000,Standard,132.0,monthly,https://web.archive.org/web/20260708214531/https://www.omnisend.com/pricing/
+2026-08,omnisend,10000,Standard,132.0,monthly,https://web.archive.org/web/20260814012123/https://www.omnisend.com/pricing/
+2026-09,omnisend,10000,Standard,132.0,monthly,https://web.archive.org/web/20260907105638/https://www.omnisend.com/pricing/
+2026-10,omnisend,10000,Standard,132.0,monthly,https://web.archive.org/web/20261002164238/https://www.omnisend.com/pricing/
+2026-11,omnisend,10000,Standard,132.0,monthly,https://web.archive.org/web/20261102082251/https://www.omnisend.com/pricing/
+2026-09,sender,1000,Standard,10.0,monthly,https://web.archive.org/web/20260907184646/https://cdn.sender.net/plans/context.json
+2026-10,sender,1000,Standard,15.0,monthly,https://web.archive.org/web/20261012231807/https://cdn.sender.net/plans/context.json
+2026-09,sender,10000,Standard,57.0,monthly,https://web.archive.org/web/20260907184646/https://cdn.sender.net/plans/context.json
+2026-10,sender,10000,Standard,69.0,monthly,https://web.archive.org/web/20261012231807/https://cdn.sender.net/plans/context.json
+2023-02,sendpulse,1000,Standard,12.0,monthly,https://web.archive.org/web/20230223154558/https://sendpulse.com/prices
+2023-03,sendpulse,1000,Standard,12.0,monthly,https://web.archive.org/web/20230307225051/https://sendpulse.com/prices
+2023-04,sendpulse,1000,Standard,12.0,monthly,https://web.archive.org/web/20230402123239/https://sendpulse.com/prices
+2023-06,sendpulse,1000,Standard,12.0,monthly,https://web.archive.org/web/20230605125403/https://sendpulse.com/prices
+2023-08,sendpulse,1000,Standard,12.0,monthly,https://web.archive.org/web/20230805060008/https://sendpulse.com/prices
+2023-10,sendpulse,1000,Standard,12.0,monthly,https://web.archive.org/web/20231004224554/https://sendpulse.com/prices
+2023-12,sendpulse,1000,Standard,12.0,monthly,https://web.archive.org/web/20231205005235/https://sendpulse.com/prices
+2024-01,sendpulse,1000,Standard,12.0,monthly,https://web.archive.org/web/20240108160430/https://sendpulse.com/prices
+2024-02,sendpulse,1000,Standard,12.0,monthly,https://web.archive.org/web/20240209013428/https://sendpulse.com/prices
+2024-04,sendpulse,1000,Standard,12.0,monthly,https://web.archive.org/web/20240419014430/https://sendpulse.com/prices
+2024-05,sendpulse,1000,Standard,12.0,monthly,https://web.archive.org/web/20240527055530/https://sendpulse.com/prices
+2024-06,sendpulse,1000,Standard,12.0,monthly,https://web.archive.org/web/20240618145503/https://sendpulse.com/prices
+2024-07,sendpulse,1000,Standard,12.0,monthly,https://web.archive.org/web/20240715030104/https://sendpulse.com/prices
+2024-08,sendpulse,1000,Standard,12.0,monthly,https://web.archive.org/web/20240814134147/https://sendpulse.com/prices
+2024-09,sendpulse,1000,Standard,15.0,monthly,https://web.archive.org/web/20240916021851/https://sendpulse.com/prices
+2023-02,sendpulse,10000,Standard,53.0,monthly,https://web.archive.org/web/20230223154558/https://sendpulse.com/prices
+2023-03,sendpulse,10000,Standard,53.0,monthly,https://web.archive.org/web/20230307225051/https://sendpulse.com/prices
+2023-04,sendpulse,10000,Standard,53.0,monthly,https://web.archive.org/web/20230402123239/https://sendpulse.com/prices
+2023-06,sendpulse,10000,Standard,53.0,monthly,https://web.archive.org/web/20230605125403/https://sendpulse.com/prices
+2023-08,sendpulse,10000,Standard,53.0,monthly,https://web.archive.org/web/20230805060008/https://sendpulse.com/prices
+2023-10,sendpulse,10000,Standard,53.0,monthly,https://web.archive.org/web/20231004224554/https://sendpulse.com/prices
+2023-12,sendpulse,10000,Standard,53.0,monthly,https://web.archive.org/web/20231205005235/https://sendpulse.com/prices
+2024-01,sendpulse,10000,Standard,53.0,monthly,https://web.archive.org/web/20240108160430/https://sendpulse.com/prices
+2024-02,sendpulse,10000,Standard,53.0,monthly,https://web.archive.org/web/20240209013428/https://sendpulse.com/prices
+2024-04,sendpulse,10000,Standard,53.0,monthly,https://web.archive.org/web/20240419014430/https://sendpulse.com/prices
+2024-05,sendpulse,10000,Standard,53.0,monthly,https://web.archive.org/web/20240527055530/https://sendpulse.com/prices
+2024-06,sendpulse,10000,Standard,53.0,monthly,https://web.archive.org/web/20240618145503/https://sendpulse.com/prices
+2024-07,sendpulse,10000,Standard,53.0,monthly,https://web.archive.org/web/20240715030104/https://sendpulse.com/prices
+2024-08,sendpulse,10000,Standard,53.0,monthly,https://web.archive.org/web/20240814134147/https://sendpulse.com/prices
+2024-09,sendpulse,10000,Standard,65.0,monthly,https://web.archive.org/web/20240916021851/https://sendpulse.com/prices
+2023-01,substack,1000,Substack,0.0,monthly,https://web.archive.org/web/20230118064723/https://substack.com/going-paid
+2023-02,substack,1000,Substack,0.0,monthly,https://web.archive.org/web/20230216195155/https://substack.com/going-paid
+2023-03,substack,1000,Substack,0.0,monthly,https://web.archive.org/web/20230306024600/https://substack.com/going-paid
+2023-06,substack,1000,Substack,0.0,monthly,https://web.archive.org/web/20230610155331/https://substack.com/going-paid
+2023-08,substack,1000,Substack,0.0,monthly,https://web.archive.org/web/20230801041107/http://substack.com/going-paid
+2023-10,substack,1000,Substack,0.0,monthly,https://web.archive.org/web/20231021002704/http://substack.com/going-paid
+2023-11,substack,1000,Substack,0.0,monthly,https://web.archive.org/web/20231101195824/http://substack.com/going-paid
+2023-12,substack,1000,Substack,0.0,monthly,https://web.archive.org/web/20231215132621/https://substack.com/going-paid
+2024-01,substack,1000,Substack,0.0,monthly,https://web.archive.org/web/20240108051217/https://substack.com/going-paid
+2024-02,substack,1000,Substack,0.0,monthly,https://web.archive.org/web/20240218170135/https://substack.com/going-paid
+2024-03,substack,1000,Substack,0.0,monthly,https://web.archive.org/web/20240325235922/https://substack.com/going-paid
+2024-04,substack,1000,Substack,0.0,monthly,https://web.archive.org/web/20240407024234/https://substack.com/going-paid
+2024-05,substack,1000,Substack,0.0,monthly,https://web.archive.org/web/20240501182936/https://substack.com/going-paid
+2024-07,substack,1000,Substack,0.0,monthly,https://web.archive.org/web/20240730044441/https://substack.com/going-paid
+2024-08,substack,1000,Substack,0.0,monthly,https://web.archive.org/web/20240812022152/https://substack.com/going-paid
+2024-09,substack,1000,Substack,0.0,monthly,https://web.archive.org/web/20240915163926/https://substack.com/going-paid
+2024-10,substack,1000,Substack,0.0,monthly,https://web.archive.org/web/20241007065252/https://substack.com/going-paid
+2024-11,substack,1000,Substack,0.0,monthly,https://web.archive.org/web/20241108104546/https://substack.com/going-paid
+2024-12,substack,1000,Substack,0.0,monthly,https://web.archive.org/web/20241211193939/https://substack.com/going-paid
+2025-01,substack,1000,Substack,0.0,monthly,https://web.archive.org/web/20250114081342/https://substack.com/going-paid
+2025-02,substack,1000,Substack,0.0,monthly,https://web.archive.org/web/20250211104352/https://substack.com/going-paid
+2025-03,substack,1000,Substack,0.0,monthly,https://web.archive.org/web/20250304231304/https://substack.com/going-paid
+2025-04,substack,1000,Substack,0.0,monthly,https://web.archive.org/web/20250425194656/https://substack.com/going-paid
+2025-05,substack,1000,Substack,0.0,monthly,https://web.archive.org/web/20250505182248/https://substack.com/going-paid
+2025-06,substack,1000,Substack,0.0,monthly,https://web.archive.org/web/20250601055414/https://substack.com/going-paid
+2025-07,substack,1000,Substack,0.0,monthly,https://web.archive.org/web/20250702034300/https://substack.com/going-paid
+2025-08,substack,1000,Substack,0.0,monthly,https://web.archive.org/web/20250808170448/https://substack.com/going-paid
+2025-09,substack,1000,Substack,0.0,monthly,https://web.archive.org/web/20250908124414/https://substack.com/going-paid
+2025-10,substack,1000,Substack,0.0,monthly,https://web.archive.org/web/20251002095156/https://substack.com/going-paid
+2025-11,substack,1000,Substack,0.0,monthly,https://web.archive.org/web/20251101060859/https://substack.com/going-paid
+2025-12,substack,1000,Substack,0.0,monthly,https://web.archive.org/web/20251202092440/https://substack.com/going-paid
+2026-01,substack,1000,Substack,0.0,monthly,https://web.archive.org/web/20260102132909/https://substack.com/going-paid
+2026-02,substack,1000,Substack,0.0,monthly,https://web.archive.org/web/20260201234701/https://substack.com/going-paid
+2026-03,substack,1000,Substack,0.0,monthly,https://web.archive.org/web/20260302203943/https://substack.com/going-paid
+2026-04,substack,1000,Substack,0.0,monthly,https://web.archive.org/web/20260403214701/https://substack.com/going-paid
+2026-05,substack,1000,Substack,0.0,monthly,https://web.archive.org/web/20260501042246/https://substack.com/going-paid
+2026-06,substack,1000,Substack,0.0,monthly,https://web.archive.org/web/20260604034452/https://substack.com/going-paid
+2026-07,substack,1000,Substack,0.0,monthly,https://web.archive.org/web/20260701121226/https://substack.com/going-paid
+2026-08,substack,1000,Substack,0.0,monthly,https://web.archive.org/web/20260801053617/https://substack.com/going-paid
+2026-09,substack,1000,Substack,0.0,monthly,https://web.archive.org/web/20260902040808/https://substack.com/going-paid
+2026-10,substack,1000,Substack,0.0,monthly,https://web.archive.org/web/20261003174601/https://substack.com/going-paid
+2026-11,substack,1000,Substack,0.0,monthly,https://web.archive.org/web/20261103061931/https://substack.com/going-paid
+2023-01,substack,10000,Substack,0.0,monthly,https://web.archive.org/web/20230118064723/https://substack.com/going-paid
+2023-02,substack,10000,Substack,0.0,monthly,https://web.archive.org/web/20230216195155/https://substack.com/going-paid
+2023-03,substack,10000,Substack,0.0,monthly,https://web.archive.org/web/20230306024600/https://substack.com/going-paid
+2023-06,substack,10000,Substack,0.0,monthly,https://web.archive.org/web/20230610155331/https://substack.com/going-paid
+2023-08,substack,10000,Substack,0.0,monthly,https://web.archive.org/web/20230801041107/http://substack.com/going-paid
+2023-10,substack,10000,Substack,0.0,monthly,https://web.archive.org/web/20231021002704/http://substack.com/going-paid
+2023-11,substack,10000,Substack,0.0,monthly,https://web.archive.org/web/20231101195824/http://substack.com/going-paid
+2023-12,substack,10000,Substack,0.0,monthly,https://web.archive.org/web/20231215132621/https://substack.com/going-paid
+2024-01,substack,10000,Substack,0.0,monthly,https://web.archive.org/web/20240108051217/https://substack.com/going-paid
+2024-02,substack,10000,Substack,0.0,monthly,https://web.archive.org/web/20240218170135/https://substack.com/going-paid
+2024-03,substack,10000,Substack,0.0,monthly,https://web.archive.org/web/20240325235922/https://substack.com/going-paid
+2024-04,substack,10000,Substack,0.0,monthly,https://web.archive.org/web/20240407024234/https://substack.com/going-paid
+2024-05,substack,10000,Substack,0.0,monthly,https://web.archive.org/web/20240501182936/https://substack.com/going-paid
+2024-07,substack,10000,Substack,0.0,monthly,https://web.archive.org/web/20240730044441/https://substack.com/going-paid
+2024-08,substack,10000,Substack,0.0,monthly,https://web.archive.org/web/20240812022152/https://substack.com/going-paid
+2024-09,substack,10000,Substack,0.0,monthly,https://web.archive.org/web/20240915163926/https://substack.com/going-paid
+2024-10,substack,10000,Substack,0.0,monthly,https://web.archive.org/web/20241007065252/https://substack.com/going-paid
+2024-11,substack,10000,Substack,0.0,monthly,https://web.archive.org/web/20241108104546/https://substack.com/going-paid
+2024-12,substack,10000,Substack,0.0,monthly,https://web.archive.org/web/20241211193939/https://substack.com/going-paid
+2025-01,substack,10000,Substack,0.0,monthly,https://web.archive.org/web/20250114081342/https://substack.com/going-paid
+2025-02,substack,10000,Substack,0.0,monthly,https://web.archive.org/web/20250211104352/https://substack.com/going-paid
+2025-03,substack,10000,Substack,0.0,monthly,https://web.archive.org/web/20250304231304/https://substack.com/going-paid
+2025-04,substack,10000,Substack,0.0,monthly,https://web.archive.org/web/20250425194656/https://substack.com/going-paid
+2025-05,substack,10000,Substack,0.0,monthly,https://web.archive.org/web/20250505182248/https://substack.com/going-paid
+2025-06,substack,10000,Substack,0.0,monthly,https://web.archive.org/web/20250601055414/https://substack.com/going-paid
+2025-07,substack,10000,Substack,0.0,monthly,https://web.archive.org/web/20250702034300/https://substack.com/going-paid
+2025-08,substack,10000,Substack,0.0,monthly,https://web.archive.org/web/20250808170448/https://substack.com/going-paid
+2025-09,substack,10000,Substack,0.0,monthly,https://web.archive.org/web/20250908124414/https://substack.com/going-paid
+2025-10,substack,10000,Substack,0.0,monthly,https://web.archive.org/web/20251002095156/https://substack.com/going-paid
+2025-11,substack,10000,Substack,0.0,monthly,https://web.archive.org/web/20251101060859/https://substack.com/going-paid
+2025-12,substack,10000,Substack,0.0,monthly,https://web.archive.org/web/20251202092440/https://substack.com/going-paid
+2026-01,substack,10000,Substack,0.0,monthly,https://web.archive.org/web/20260102132909/https://substack.com/going-paid
+2026-02,substack,10000,Substack,0.0,monthly,https://web.archive.org/web/20260201234701/https://substack.com/going-paid
+2026-03,substack,10000,Substack,0.0,monthly,https://web.archive.org/web/20260302203943/https://substack.com/going-paid
+2026-04,substack,10000,Substack,0.0,monthly,https://web.archive.org/web/20260403214701/https://substack.com/going-paid
+2026-05,substack,10000,Substack,0.0,monthly,https://web.archive.org/web/20260501042246/https://substack.com/going-paid
+2026-06,substack,10000,Substack,0.0,monthly,https://web.archive.org/web/20260604034452/https://substack.com/going-paid
+2026-07,substack,10000,Substack,0.0,monthly,https://web.archive.org/web/20260701121226/https://substack.com/going-paid
+2026-08,substack,10000,Substack,0.0,monthly,https://web.archive.org/web/20260801053617/https://substack.com/going-paid
+2026-09,substack,10000,Substack,0.0,monthly,https://web.archive.org/web/20260902040808/https://substack.com/going-paid
+2026-10,substack,10000,Substack,0.0,monthly,https://web.archive.org/web/20261003174601/https://substack.com/going-paid
+2026-11,substack,10000,Substack,0.0,monthly,https://web.archive.org/web/20261103061931/https://substack.com/going-paid
+2023-01,systeme,1000,Startup,27.0,monthly,https://web.archive.org/web/20230115050235/https://systeme.io/pricing
+2023-02,systeme,1000,Startup,27.0,monthly,https://web.archive.org/web/20230203105743/https://systeme.io/pricing
+2023-03,systeme,1000,Startup,27.0,monthly,https://web.archive.org/web/20230307034159/https://systeme.io/pricing
+2023-09,systeme,1000,Startup,27.0,monthly,https://web.archive.org/web/20230926071927/https://systeme.io/pricing
+2023-12,systeme,1000,Startup,27.0,monthly,https://web.archive.org/web/20231216094533/https://systeme.io/pricing
+2024-01,systeme,1000,Startup,27.0,monthly,https://web.archive.org/web/20240111134505/https://systeme.io/pricing
+2024-02,systeme,1000,Startup,27.0,monthly,https://web.archive.org/web/20240214141237/https://systeme.io/pricing
+2024-03,systeme,1000,Startup,27.0,monthly,https://web.archive.org/web/20240301082523/https://systeme.io/pricing/
+2024-04,systeme,1000,Startup,27.0,monthly,https://web.archive.org/web/20240424030102/https://systeme.io/pricing
+2024-05,systeme,1000,Startup,27.0,monthly,https://web.archive.org/web/20240509010407/https://systeme.io/pricing
+2024-06,systeme,1000,Startup,27.0,monthly,https://web.archive.org/web/20240616085517/https://systeme.io/pricing
+2024-07,systeme,1000,Startup,27.0,monthly,https://web.archive.org/web/20240701044213/https://systeme.io/pricing
+2024-08,systeme,1000,Startup,27.0,monthly,https://web.archive.org/web/20240807183618/https://systeme.io/pricing
+2024-09,systeme,1000,Startup,27.0,monthly,https://web.archive.org/web/20240909205604/https://systeme.io/pricing
+2024-10,systeme,1000,Startup,27.0,monthly,https://web.archive.org/web/20241002141857/https://systeme.io/pricing
+2024-11,systeme,1000,Startup,27.0,monthly,https://web.archive.org/web/20241108081119/https://systeme.io/pricing
+2024-12,systeme,1000,Startup,27.0,monthly,https://web.archive.org/web/20241205171715/https://systeme.io/pricing
+2025-01,systeme,1000,Startup,27.0,monthly,https://web.archive.org/web/20250110160643/https://systeme.io/pricing
+2025-02,systeme,1000,Startup,27.0,monthly,https://web.archive.org/web/20250203213928/https://systeme.io/pricing
+2025-03,systeme,1000,Startup,27.0,monthly,https://web.archive.org/web/20250304053118/https://systeme.io/pricing
+2025-04,systeme,1000,Startup,27.0,monthly,https://web.archive.org/web/20250401095450/https://systeme.io/pricing
+2025-05,systeme,1000,Startup,27.0,monthly,https://web.archive.org/web/20250504022815/https://systeme.io/api/user-plans/en
+2025-06,systeme,1000,Startup,17.0,monthly,https://web.archive.org/web/20250612061728/https://systeme.io/api/user-plans/en
+2025-07,systeme,1000,Startup,17.0,monthly,https://web.archive.org/web/20250706023430/https://systeme.io/api/user-plans/en
+2025-09,systeme,1000,Startup,17.0,monthly,https://web.archive.org/web/20250901015827/https://systeme.io/pricing
+2025-10,systeme,1000,Startup,17.0,monthly,https://web.archive.org/web/20251007055327/https://systeme.io/pricing
+2025-11,systeme,1000,Startup,17.0,monthly,https://web.archive.org/web/20251104010136/https://systeme.io/pricing
+2026-01,systeme,1000,Startup,17.0,monthly,https://web.archive.org/web/20260115220001/https://systeme.io/api/user-plans/en
+2026-02,systeme,1000,Startup,17.0,monthly,https://web.archive.org/web/20260215160019/https://systeme.io/api/user-plans/en
+2026-05,systeme,1000,Startup,17.0,monthly,https://web.archive.org/web/20260514064554/https://systeme.io/api/user-plans/en
+2026-06,systeme,1000,Startup,17.0,monthly,https://web.archive.org/web/20260620023615/https://systeme.io/api/user-plans/en
+2026-10,systeme,1000,Startup,17.0,monthly,https://web.archive.org/web/20261019190350/https://systeme.io/api/user-plans/en
+2023-01,systeme,10000,Webinar,47.0,monthly,https://web.archive.org/web/20230115050235/https://systeme.io/pricing
+2023-02,systeme,10000,Webinar,47.0,monthly,https://web.archive.org/web/20230203105743/https://systeme.io/pricing
+2023-03,systeme,10000,Webinar,47.0,monthly,https://web.archive.org/web/20230307034159/https://systeme.io/pricing
+2023-09,systeme,10000,Webinar,47.0,monthly,https://web.archive.org/web/20230926071927/https://systeme.io/pricing
+2023-12,systeme,10000,Webinar,47.0,monthly,https://web.archive.org/web/20231216094533/https://systeme.io/pricing
+2024-01,systeme,10000,Webinar,47.0,monthly,https://web.archive.org/web/20240111134505/https://systeme.io/pricing
+2024-02,systeme,10000,Webinar,47.0,monthly,https://web.archive.org/web/20240214141237/https://systeme.io/pricing
+2024-03,systeme,10000,Webinar,47.0,monthly,https://web.archive.org/web/20240301082523/https://systeme.io/pricing/
+2024-04,systeme,10000,Webinar,47.0,monthly,https://web.archive.org/web/20240424030102/https://systeme.io/pricing
+2024-05,systeme,10000,Webinar,47.0,monthly,https://web.archive.org/web/20240509010407/https://systeme.io/pricing
+2024-06,systeme,10000,Webinar,47.0,monthly,https://web.archive.org/web/20240616085517/https://systeme.io/pricing
+2024-07,systeme,10000,Webinar,47.0,monthly,https://web.archive.org/web/20240701044213/https://systeme.io/pricing
+2024-08,systeme,10000,Webinar,47.0,monthly,https://web.archive.org/web/20240807183618/https://systeme.io/pricing
+2024-09,systeme,10000,Webinar,47.0,monthly,https://web.archive.org/web/20240909205604/https://systeme.io/pricing
+2024-10,systeme,10000,Webinar,47.0,monthly,https://web.archive.org/web/20241002141857/https://systeme.io/pricing
+2024-11,systeme,10000,Webinar,47.0,monthly,https://web.archive.org/web/20241108081119/https://systeme.io/pricing
+2024-12,systeme,10000,Webinar,47.0,monthly,https://web.archive.org/web/20241205171715/https://systeme.io/pricing
+2025-01,systeme,10000,Webinar,47.0,monthly,https://web.archive.org/web/20250110160643/https://systeme.io/pricing
+2025-02,systeme,10000,Webinar,47.0,monthly,https://web.archive.org/web/20250203213928/https://systeme.io/pricing
+2025-03,systeme,10000,Webinar,47.0,monthly,https://web.archive.org/web/20250304053118/https://systeme.io/pricing
+2025-04,systeme,10000,Webinar,47.0,monthly,https://web.archive.org/web/20250401095450/https://systeme.io/pricing
+2025-05,systeme,10000,Webinar,47.0,monthly,https://web.archive.org/web/20250504022815/https://systeme.io/api/user-plans/en
+2025-06,systeme,10000,Webinar,47.0,monthly,https://web.archive.org/web/20250612061728/https://systeme.io/api/user-plans/en
+2025-07,systeme,10000,Webinar,47.0,monthly,https://web.archive.org/web/20250706023430/https://systeme.io/api/user-plans/en
+2025-09,systeme,10000,Webinar,47.0,monthly,https://web.archive.org/web/20250901015827/https://systeme.io/pricing
+2025-10,systeme,10000,Webinar,47.0,monthly,https://web.archive.org/web/20251007055327/https://systeme.io/pricing
+2025-11,systeme,10000,Webinar,47.0,monthly,https://web.archive.org/web/20251104010136/https://systeme.io/pricing
+2026-01,systeme,10000,Webinar,47.0,monthly,https://web.archive.org/web/20260115220001/https://systeme.io/api/user-plans/en
+2026-02,systeme,10000,Webinar,47.0,monthly,https://web.archive.org/web/20260215160019/https://systeme.io/api/user-plans/en
+2026-05,systeme,10000,Webinar,47.0,monthly,https://web.archive.org/web/20260514064554/https://systeme.io/api/user-plans/en
+2026-06,systeme,10000,Webinar,47.0,monthly,https://web.archive.org/web/20260620023615/https://systeme.io/api/user-plans/en
+2026-10,systeme,10000,Webinar,47.0,monthly,https://web.archive.org/web/20261019190350/https://systeme.io/api/user-plans/en

@@ -1,0 +1,23 @@
+platform_id,platform,bills_by,currency,free_plan,free_plan_contacts,free_plan_emails_per_month,checked_on,source_url,page
+activecampaign,ActiveCampaign,contacts,USD,no,,,2026-12-27,https://www.activecampaign.com/pricing,https://emailprices.com/pricing/activecampaign
+aweber,AWeber,subscribers,USD,not stated,,,2026-12-27,https://www.aweber.com/pricing.htm,https://emailprices.com/pricing/aweber
+beehiiv,beehiiv,subscribers,USD,yes,2500,,2026-12-27,https://www.beehiiv.com/pricing,https://emailprices.com/pricing/beehiiv
+benchmark,Benchmark Email,contacts,USD,yes,500,1000,2026-12-27,https://www.benchmarkemail.com/pricing/,https://emailprices.com/pricing/benchmark
+brevo,Brevo,emails,USD,yes,,,2026-12-27,https://www.brevo.com/pricing/,https://emailprices.com/pricing/brevo
+constant-contact,Constant Contact,contacts and email sends,USD,not stated,,,2026-12-14,https://www.constantcontact.com/pricing,https://emailprices.com/pricing/constant-contact
+drip,Drip,"people on the list (one plan, all features)",USD,no,,,2026-12-27,https://www.drip.com/pricing,https://emailprices.com/pricing/drip
+emailoctopus,EmailOctopus,subscribers (email allowance scales with the bracket),USD,yes,2500,10000,2026-12-27,https://emailoctopus.com/pricing,https://emailprices.com/pricing/emailoctopus
+flodesk,Flodesk,flat rate (unlimited subscribers and emails),USD,yes,,0,2026-12-27,https://flodesk.com/pricing,https://emailprices.com/pricing/flodesk
+getresponse,GetResponse,contacts,USD,yes,500,2500,2026-12-27,https://www.getresponse.com/pricing,https://emailprices.com/pricing/getresponse
+ghost,Ghost(Pro),members (free + paid newsletter members),USD,no,,,2026-12-27,https://ghost.org/pricing/,https://emailprices.com/pricing/ghost
+hubspot,HubSpot Marketing Hub,seats + emails sent (marketing contacts are not billed),USD,yes,,300,2026-12-27,https://www.hubspot.com/pricing/marketing,https://emailprices.com/pricing/hubspot
+kit,Kit,subscribers,USD,yes,10000,,2026-12-27,https://kit.com/pricing,https://emailprices.com/pricing/kit
+klaviyo,Klaviyo,active profiles (e-commerce marketing platform),USD,yes,250,500,2026-12-27,https://www.klaviyo.com/pricing,https://emailprices.com/pricing/klaviyo
+mailchimp,Mailchimp,contacts,USD,yes,250,500,2026-12-27,https://mailchimp.com/pricing/marketing/,https://emailprices.com/pricing/mailchimp
+mailerlite,MailerLite,subscribers,USD,yes,250,2500,2026-12-27,https://www.mailerlite.com/pricing,https://emailprices.com/pricing/mailerlite
+moosend,Moosend,contacts,USD,no,,,2026-12-27,https://moosend.com/pricing/,https://emailprices.com/pricing/moosend
+omnisend,Omnisend,contacts (billable profiles; e-commerce marketing platform),USD,yes,250,500,2026-12-27,https://www.omnisend.com/pricing/,https://emailprices.com/pricing/omnisend
+sender,Sender,subscribers (email credits scale with the bracket),USD,yes,2500,15000,2026-12-27,https://www.sender.net/pricing/,https://emailprices.com/pricing/sender
+sendpulse,SendPulse,subscribers,USD,yes,500,15000,2026-12-27,https://sendpulse.com/prices/email,https://emailprices.com/pricing/sendpulse
+substack,Substack,revenue share,USD,yes,,,2026-12-27,https://substack.com/going-paid,https://emailprices.com/pricing/substack
+systeme,Systeme.io,flat plans by contact limit (all-in-one platform),USD,yes,2000,,2026-12-27,https://systeme.io/pricing,https://emailprices.com/pricing/systeme
