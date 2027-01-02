@@ -2,7 +2,7 @@
 
 What 22 email marketing platforms charge, at list sizes from 500 to 150,000 contacts, plus their price history since 2023. Every price comes from the platform's own pricing page, or the price file that page loads.
 
-**Snapshot: 2026-12-27**, updated monthly. Live prices, updated daily: [emailprices.com](https://emailprices.com).
+**Snapshot: 2027-01-02**, updated monthly. Live prices, updated daily: [emailprices.com](https://emailprices.com).
 
 ## What does email marketing cost at 1,000 and 10,000 contacts?
 
@@ -23,8 +23,8 @@ The middle price at 1,000 contacts is **$19 a month**, across the 21 platforms w
 | [MailerLite](https://emailprices.com/pricing/mailerlite) | $19 | $89 |
 | [Omnisend](https://emailprices.com/pricing/omnisend) | $20 | $132 |
 | [AWeber](https://emailprices.com/pricing/aweber) | $25 | $100 |
-| [Constant Contact](https://emailprices.com/pricing/constant-contact) | $25.50 (billed yearly) | $102 (billed yearly) |
 | [Mailchimp](https://emailprices.com/pricing/mailchimp) | $26.50 | $110 |
+| [Constant Contact](https://emailprices.com/pricing/constant-contact) | $30 | $120 |
 | [HubSpot Marketing Hub](https://emailprices.com/pricing/hubspot) | $30 | no listed price |
 | [Klaviyo](https://emailprices.com/pricing/klaviyo) | $30 | $150 |
 | [Drip](https://emailprices.com/pricing/drip) | $39 | $154 |
@@ -64,7 +64,7 @@ More detail: [how we check prices](https://emailprices.com/method).
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): use it for anything, with credit and a link.
 
-> Email Prices (emailprices.com), prices checked 2026-12-27
+> Email Prices (emailprices.com), prices checked 2027-01-02
 
 This dataset is made by the people who run emailprices.com. Some links on that site are affiliate links; they don't affect the prices. Platform names belong to their owners.
 
